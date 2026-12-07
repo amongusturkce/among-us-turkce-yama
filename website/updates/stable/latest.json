@@ -2,34 +2,40 @@
   "semasi": 1,
   "urun": {
     "ad": "Among Us Türkçe Yama",
-    "surum_etiketi": "v2.5"
+    "surum_etiketi": "v2.6"
   },
   "kanal": "stable",
   "kilitli": false,
   "yama": {
-    "surum": "2.6.0",
-    "tarih": "2026-11-23",
-    "notlar": "Among Us Türkçe Yama v2.5. Yama artık yaklaşık 2 MB ve uygulamanın içinde geliyor; site ve uygulama güncellendi, ana menü logosu yenilendi. Desteklenen oyun sürümü: 2026.9.29. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+    "surum": "2.7.0",
+    "tarih": "2026-12-07",
+    "notlar": "Among Us Türkçe Yama v2.6: oyunun 19.1 güncellemesi (2026.12.1) için güncellendi. Haritalardaki oda tabelaları ve yer yazıları Türkçe, Ayarlar > Hakkında'ya \"Rol Adları\" ayarı eklendi, kozmetik adları Türkçeleştirildi, Ğ ve Ş harfleri düzeltildi. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
     "minimum_atr": "5.4.0"
   },
   "oyun": {
     "surumler": [
-      "2026.9.29"
-    ]
+      "2026.12.1"
+    ],
+    "steam_yapilar": [
+      "26576233"
+    ],
+    "steam_etiketleri": {
+      "26576233": "19.1.0"
+    }
   },
   "paketler": [
     {
       "platform": "epic",
       "platform_adi": "Epic Games",
       "oyun_surumleri": [
-        "2026.9.29"
+        "2026.12.1"
       ],
-      "dosya": "atr-yama-2.6.0-epic.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.6.0/atr-yama-2.6.0-epic.zip",
-      "boyut": 1984921,
-      "sha256": "8483c18bbbd269635430662771c6a3eb3138d739e7093fa8f524217c24d6e5fe",
-      "tarih": "2026-11-23",
-      "notlar": "Among Us Türkçe Yama v2.5. Yama artık yaklaşık 2 MB ve uygulamanın içinde geliyor; site ve uygulama güncellendi, ana menü logosu yenilendi. Desteklenen oyun sürümü: 2026.9.29. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "dosya": "atr-yama-2.7.0-epic.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.7.0/atr-yama-2.7.0-epic.zip",
+      "boyut": 2078044,
+      "sha256": "e89c096ca0f10f4b38662d6cfed7891dbfa3f29dd8b45fdb3631d997833a2719",
+      "tarih": "2026-12-07",
+      "notlar": "Among Us Türkçe Yama v2.6. Haritalardaki oda tabelaları Türkçe, \"Rol Adları\" ayarı, kozmetik adları Türkçe, Ğ ve Ş düzeltmesi. Desteklenen oyun sürümü: 2026.12.1 (19.1). Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/cosmica_assets_all.bundle",
@@ -138,14 +144,16 @@
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/cosmicubelny24_assets_all.bundle",
           "boyut": 21620297,
-          "sha256": "b5d3ce60ac7a92ead3c73950c68b64f19bcdb947ecd26ec13d7337f9a8067640",
-          "orijinal_sha256": "661d856ba482fa38be7e38ef7fced34938439be0f658a8da8f2700434c7dcdaf",
+          "sha256": "0df2a48a7ffb0d290aa13169a085f650fd9899b89226416e09baf57d6273e08f",
+          "orijinal_sha256": "6c2b5d866d71f9520a5f7218703facdbd8869258dd668ed58e37bc6e1b391101",
           "kabul": [
+            "1f0ae7e9cdac3aaace44752a787a8cde31f2e2134288cc7b362112e305644a1c",
             "65d353e34cf3a56ec62acbde1112a97c2f449312b9b634b5285cc58f044397b2",
+            "b5d3ce60ac7a92ead3c73950c68b64f19bcdb947ecd26ec13d7337f9a8067640",
             "d2acc5c7d061d2885e3313fb207a1fa7c8e4e0f67a6f8fd1892c9717a2e3f7e2"
           ],
           "delta_yolu": "delta/01.vcdiff",
-          "delta_sha256": "bcd4aa880ea1db9ecc981682f896d7f3b231ec0cf4c95af7bf63d779c53a15cc",
+          "delta_sha256": "fdc796e48a92c9265fe6833db2f7b076948f43963f325c834e43e8312e06bc66",
           "kaynak_bloklar": [
             [
               64,
@@ -173,60 +181,60 @@
             ],
             [
               134307,
-              104634,
+              104635,
               131072,
               3
             ],
             [
-              4434344,
+              4434345,
               50661,
               131072,
               3
             ],
             [
-              4841960,
+              4841961,
               40134,
               131072,
               3
             ],
             [
-              5535754,
+              5535755,
               57061,
               131072,
               3
             ],
             [
-              5592815,
+              5592816,
               78065,
               131072,
               3
             ],
             [
-              9844249,
+              9844250,
               51000,
               131072,
               3
             ],
             [
-              9895249,
+              9895250,
               38918,
               131072,
               3
             ],
             [
-              10075363,
+              10075364,
               21683,
               131072,
               3
             ],
             [
-              18035549,
+              18035550,
               48627,
               131072,
               3
             ],
             [
-              18084176,
+              18084177,
               38133,
               131072,
               3
@@ -328,14 +336,16 @@
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/hanami_assets_all.bundle",
           "boyut": 22975722,
-          "sha256": "27958dd41f8e165096a91738d2f1aad71df2e75e6ded792c5751e9d6bb5e58c7",
-          "orijinal_sha256": "97e4a4537cd63854f592ba2cce618728d70568c8e068841b1a391c7495c8b2ca",
+          "sha256": "73ed041cb4a40ee9748c5e56f3ad14865c111b7708d064eada0014e56779f330",
+          "orijinal_sha256": "7e0a51ee2d6dfdb44f467519143f1b1c18a40ebca4b2adf685b1c34e43c0522b",
           "kabul": [
+            "27958dd41f8e165096a91738d2f1aad71df2e75e6ded792c5751e9d6bb5e58c7",
             "4b01860e1a294f1c3fd84d25be7df124237dbd3db579d259486ef980b6796483",
+            "75a42dec7bd8fcdee55bc0614084fe1e5281ec183b5fdd28806dab7e648823a0",
             "e629b465c6fb48232173cefe6c406385c10e53bc13b26085e131620a01b4fa98"
           ],
           "delta_yolu": "delta/03.vcdiff",
-          "delta_sha256": "2a2be1cd65d505d6be905f32ab0a92546de7f1566a2212879b3ad6f439608764",
+          "delta_sha256": "f55dad094c17e97aa7d80bbd9ca3564d1574374dd7d6d8e0f1a9e31597966287",
           "kaynak_bloklar": [
             [
               64,
@@ -432,18 +442,20 @@
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/initialcosmetics_assets_all.bundle",
           "boyut": 212113386,
-          "sha256": "da0b7c9b319a5a4af1b23a21b657b8b10cd2140fb6be36122bed622d8e7ca1e9",
-          "orijinal_sha256": "a7d4fb989bb0cb5d74c64236b02d601b100ed78bed97abcc1c88cd81052f7939",
+          "sha256": "e73410ff086e0376d33edc39b6a1df5e12a958cd487dc391b40235b42cb52586",
+          "orijinal_sha256": "142eca57c3b40624c43fce09073703494f49d4bfa9c9718871efd4a7426746d6",
           "kabul": [
+            "da0b7c9b319a5a4af1b23a21b657b8b10cd2140fb6be36122bed622d8e7ca1e9",
             "db96d3bbcdbad356e69b4cac5f136ab34959804f08e67daac0e7d8a10fbdb9db",
+            "df779225a1d493415f83f7c9914b7d2765f70412088b6d0d8f8645eed13eb527",
             "f607d6d40d83c64009115940f040bfc8ab6630db709461525076137256264e5f"
           ],
           "delta_yolu": "delta/04.vcdiff",
-          "delta_sha256": "f96e048a7b1a2dbffdff3da173b9a74c26560acb5fabac0f01c63481a3f0aea0",
+          "delta_sha256": "f1f496bf743b530630069cdd3776c9df6ae4841505db4e48a40940edb4d67308",
           "kaynak_bloklar": [
             [
               64,
-              22862,
+              22861,
               62009,
               3
             ],
@@ -743,102 +755,102 @@
             ],
             [
               39434613,
-              58549,
+              58551,
               131072,
               3
             ],
             [
-              40307966,
+              40307968,
               54786,
               131072,
               3
             ],
             [
-              42361279,
+              42361281,
               59805,
               131072,
               3
             ],
             [
-              43045200,
+              43045202,
               54498,
               131072,
               3
             ],
             [
-              43437126,
-              59963,
+              43437128,
+              59965,
               131072,
               3
             ],
             [
-              44014212,
+              44014216,
               56130,
               131072,
               3
             ],
             [
-              46291023,
+              46291027,
               56600,
               131072,
               3
             ],
             [
-              46402722,
+              46402726,
               57296,
               131072,
               3
             ],
             [
-              47089384,
+              47089388,
               58981,
               131072,
               3
             ],
             [
-              56448881,
+              56448885,
               59264,
               131072,
               3
             ],
             [
-              57853433,
+              57853437,
               61038,
               131072,
               3
             ],
             [
-              58549399,
+              58549403,
               57667,
               131072,
               3
             ],
             [
-              58838922,
+              58838926,
               57126,
               131072,
               3
             ],
             [
-              58896048,
+              58896052,
               54646,
               131072,
               3
             ],
             [
-              59691173,
+              59691177,
               59550,
               131072,
               3
             ],
             [
-              61059097,
+              61059101,
               56682,
               131072,
               3
             ],
             [
-              61227437,
+              61227441,
               53662,
               131072,
               3
@@ -847,16 +859,18 @@
         },
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/initialmaps_assets_all.bundle",
-          "boyut": 182675535,
-          "sha256": "fb8e38487a9e7343d67eb0c890115b238cad7000de76809b9f3732801853811d",
+          "boyut": 187225105,
+          "sha256": "e0eae2d432c32787a2def55d1df73e6edb18d07bc7e779386aa63ad7c39ca02f",
           "orijinal_sha256": "204fc4bde5ac246e7aaa223c571095cd72721511d41514b0c5f3361638407082",
           "kabul": [
             "619ebcc3f1084a62b576b01271e0b9946f6111e89a1a89d6c3c5cae405439d3a",
             "9e3f71069eb5a48de925b9bd7246ad76a65e00607ed0fae6116d96f90979c0dc",
-            "c446bac01689d2a71d84dc16e162dcaa328ee67c9dd46850eea03390abfbc3e8"
+            "c446bac01689d2a71d84dc16e162dcaa328ee67c9dd46850eea03390abfbc3e8",
+            "edf51a40909bb61b2aeb32fdc2b546ebffd9f4425807e70dcdf68a6c7935e789",
+            "fb8e38487a9e7343d67eb0c890115b238cad7000de76809b9f3732801853811d"
           ],
           "delta_yolu": "delta/05.vcdiff",
-          "delta_sha256": "115b7d4f1605e02683082a783dbf52f1c08d4e2f57c593a7c7463f3c52d4908f",
+          "delta_sha256": "6c483891db1caf42ac049b17a8626ea8de102ae3901fa85208da1407e61b9e47",
           "kaynak_bloklar": [
             [
               64,
@@ -1953,6 +1967,240 @@
             [
               50951940,
               27722,
+              131072,
+              3
+            ],
+            [
+              51344719,
+              1365,
+              131072,
+              3
+            ],
+            [
+              51346084,
+              1969,
+              131072,
+              3
+            ],
+            [
+              52569401,
+              3923,
+              131072,
+              3
+            ],
+            [
+              52573324,
+              3129,
+              131072,
+              3
+            ],
+            [
+              52576453,
+              2315,
+              131072,
+              3
+            ],
+            [
+              59705408,
+              17610,
+              131072,
+              3
+            ],
+            [
+              59805762,
+              30885,
+              131072,
+              3
+            ],
+            [
+              59836647,
+              28457,
+              131072,
+              3
+            ],
+            [
+              59921188,
+              28733,
+              131072,
+              3
+            ],
+            [
+              59949921,
+              22127,
+              131072,
+              3
+            ],
+            [
+              60064299,
+              17724,
+              131072,
+              3
+            ],
+            [
+              62390975,
+              35735,
+              131072,
+              3
+            ],
+            [
+              69971929,
+              31767,
+              131072,
+              3
+            ],
+            [
+              70003696,
+              16869,
+              131072,
+              3
+            ],
+            [
+              70952360,
+              7915,
+              131072,
+              3
+            ],
+            [
+              70960275,
+              9704,
+              131072,
+              3
+            ],
+            [
+              70969979,
+              8885,
+              131072,
+              3
+            ],
+            [
+              82824417,
+              24306,
+              131072,
+              3
+            ],
+            [
+              83075648,
+              26146,
+              131072,
+              3
+            ],
+            [
+              83123667,
+              27914,
+              131072,
+              3
+            ],
+            [
+              83151581,
+              26367,
+              131072,
+              3
+            ],
+            [
+              83253945,
+              22959,
+              131072,
+              3
+            ],
+            [
+              83325650,
+              18840,
+              131072,
+              3
+            ],
+            [
+              83344490,
+              20688,
+              131072,
+              3
+            ],
+            [
+              83365178,
+              18052,
+              131072,
+              3
+            ],
+            [
+              90047817,
+              17415,
+              131072,
+              3
+            ],
+            [
+              90065232,
+              19201,
+              131072,
+              3
+            ],
+            [
+              91089835,
+              10377,
+              131072,
+              3
+            ],
+            [
+              91100212,
+              9705,
+              131072,
+              3
+            ],
+            [
+              92435375,
+              4630,
+              131072,
+              3
+            ],
+            [
+              92440005,
+              4770,
+              131072,
+              3
+            ],
+            [
+              92444775,
+              1930,
+              131072,
+              3
+            ],
+            [
+              92456622,
+              5621,
+              131072,
+              3
+            ],
+            [
+              92462243,
+              1615,
+              131072,
+              3
+            ],
+            [
+              95158825,
+              18931,
+              131072,
+              3
+            ],
+            [
+              95177756,
+              4698,
+              131072,
+              3
+            ],
+            [
+              95182454,
+              1950,
+              131072,
+              3
+            ],
+            [
+              95194252,
+              5741,
+              131072,
+              3
+            ],
+            [
+              95199993,
+              1270,
               131072,
               3
             ]
@@ -2533,123 +2781,115 @@
           ]
         },
         {
-          "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/referencedatagroup_assets_all_320c85f5292e8c3d98eff4ef6c218ef3.bundle",
-          "boyut": 3651184,
-          "sha256": "5b550da670bb4b21401a46cb21fd7bdaedd66305dad1d4063814980b9bb91176",
-          "orijinal_sha256": "08fc5f3149e94f3ad0ef9cb1c77b29772ab02a9af6d7e5ae62bb4a557302efc7",
+          "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
+          "boyut": 3554842,
+          "sha256": "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
+          "orijinal_sha256": "0b5504393b6af244f2b9434c49a9f7f8d2cd5712737153aac3851ec531471cb6",
           "kabul": [
-            "73f5b5105eb5ccbd1614e2ebe90b658711a19492744e9f52b28e2788cef7572b",
-            "ba861d1c8dcb8a882057c02add0aad9fb98804e1abfda5662536e12296ed46d5",
-            "f7e7b6e0a120217f954f60d4bcd473f32907a80ff36e264e6ff6d47a1a21c18b"
+            "52c3b48724982e9696b4d938583516538cc65afea41da16a07955c4763e2039a"
           ],
           "delta_yolu": "delta/11.vcdiff",
-          "delta_sha256": "5cd4846301c5780f81532c6def3b526b0c330065ce7952a31e99330e38a6a4b8",
+          "delta_sha256": "cfed7351657a61d59501642e0afd1dc2f0a05f0299f66fd2b3147a0fd81f47bb",
           "kaynak_bloklar": [
             [
               64,
-              488,
+              483,
               983,
               3
             ],
             [
               560,
-              52412,
+              52724,
               131072,
               3
             ],
             [
-              52972,
-              52779,
+              53284,
+              52723,
               131072,
               3
             ],
             [
-              105751,
-              54437,
+              106007,
+              54490,
               131072,
               3
             ],
             [
-              160188,
-              54546,
+              160497,
+              54620,
               131072,
               3
             ],
             [
-              214734,
-              54339,
+              215117,
+              53721,
               131072,
               3
             ],
             [
-              360719,
-              48691,
+              361614,
+              48077,
               131072,
               3
             ],
             [
-              517233,
-              53060,
+              517698,
+              53634,
               131072,
               3
             ],
             [
-              738717,
-              53818,
+              737905,
+              54305,
               131072,
               3
             ],
             [
-              792535,
-              52346,
+              792210,
+              50577,
               131072,
               3
             ],
             [
-              844881,
-              49984,
+              842787,
+              51751,
               131072,
               3
             ],
             [
-              952074,
-              39533,
+              993136,
+              52432,
               131072,
               3
             ],
             [
-              991607,
-              53334,
+              1045568,
+              56247,
               131072,
               3
             ],
             [
-              1044941,
-              56642,
+              1153858,
+              53399,
               131072,
               3
             ],
             [
-              1101583,
-              52825,
+              1207257,
+              51865,
               131072,
               3
             ],
             [
-              1154408,
-              53483,
+              1259122,
+              58859,
               131072,
               3
             ],
             [
-              1207891,
-              53708,
-              131072,
-              3
-            ],
-            [
-              1319241,
-              38570,
+              1317981,
+              48891,
               131072,
               3
             ]
@@ -2657,76 +2897,86 @@
         },
         {
           "hedef": "level2",
-          "boyut": 1897344,
-          "sha256": "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db",
-          "orijinal_sha256": "e0123a5bc597b2da80b9918084dbda4119f8076c9205030562394e0741cfc1fc",
-          "kabul": [],
+          "boyut": 1857280,
+          "sha256": "e40052488256abd2d4617d8170f19f0e8d8be876af6a705751edcd48f76b652d",
+          "orijinal_sha256": "fb20e480c2cb178b5922a5c407489f988a1c387b86084bd335453cc2dbd9a718",
+          "kabul": [
+            "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db"
+          ],
           "delta_yolu": "delta/12.vcdiff",
-          "delta_sha256": "8ce56f4f3072981f5f02c11f4f9454201e698e7d354232a49efcd9a1fbec32b3"
+          "delta_sha256": "470c52933f8f0d1cd1238bdbc22bbf8923d2d3a6aa1031cb5ab0e2ca3d0eda05"
         },
         {
           "hedef": "resources.assets",
-          "boyut": 52823496,
-          "sha256": "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
-          "orijinal_sha256": "bc62750eae6f37eceee92155cac49431cce4ed31daf54897066382cd95bcc642",
+          "boyut": 52822568,
+          "sha256": "42f8188a0ba6bc91fb80656db73c92fafa9ffde1f7979edb3454b64975498fd2",
+          "orijinal_sha256": "0a9e7d8a4244c2ada96d94972c723e7603021cf5b57529cfae8f9bea39c60da6",
           "kabul": [
+            "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
             "f2344a95e80e15b12d8ce13c710e9ae67c5ba0b9215bf321153ea94dc47e83ec"
           ],
           "delta_yolu": "delta/13.vcdiff",
-          "delta_sha256": "37ca9e91551dac1fb38096a5aee1a489a9f22f77b9a456f3b85ea8073ad58400"
+          "delta_sha256": "6c41783f0657a9ef610315df392f29147781e6664d39de72ac8a831e4a7bf1d2"
         },
         {
           "hedef": "sharedassets2.assets",
-          "boyut": 11762384,
-          "sha256": "bb3c90fa5eb045d8e6cddcce7b0bb12b9d413332382906f41e581e9bc493ea0f",
-          "orijinal_sha256": "40301f1568a84664566b4d548e2904ddffc9145b5ee5a5c796e9021ebb881893",
+          "boyut": 11758912,
+          "sha256": "be66051d11c8881a65189461f075a682f23a358ed8edc5fcd8de24eca6e66232",
+          "orijinal_sha256": "6d4d89e1a7823fb568cf0c2dca663c0cbffb03bc733f6431e6286adf8aa32dbb",
           "kabul": [
+            "bb3c90fa5eb045d8e6cddcce7b0bb12b9d413332382906f41e581e9bc493ea0f",
             "bb9e383d7ef92847dfb4219b30fe48823afb11d6ad6116d3163c3c5c08e4282b"
           ],
           "delta_yolu": "delta/14.vcdiff",
-          "delta_sha256": "2c1a7209226e5ce86d8d7ea9deb9b7a98cb8bd72b9501aedffd0c61201c3aabe"
+          "delta_sha256": "7933213f6566796436696d56abc6e589dff1bb909486e0954aa4ea4d24f0d226"
         },
         {
           "hedef": "sharedassets2.assets.resS",
           "boyut": 207612336,
-          "sha256": "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
-          "orijinal_sha256": "a331f5b80e43bc84c4ebf7e4783653b4c7b9df21126564e824ad27a0444926c6",
+          "sha256": "9a0af2e00d028bc391a812d6753f85261536d39809fdd083c491dcf16874308b",
+          "orijinal_sha256": "e347f2147563342b98adefc25abd3b015c883e4cac678b8290881c6fa5ba4cd8",
           "kabul": [
+            "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
             "cb9f6edc303c9a5f8187fb944ac4bbd78a9f580b20814a0738968ce5e5d5f703"
           ],
           "delta_yolu": "delta/15.vcdiff",
-          "delta_sha256": "3b9a0b298d8f64f3279633cf34ce58d3a562d30ae47417ab42ffc5dde2dee4dc"
+          "delta_sha256": "ca32366589ea562cc8d9139a0080047a43e0da49eff7c0c393c404458436b104"
         },
         {
           "hedef": "sharedassets9.assets",
           "boyut": 1926032,
-          "sha256": "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca",
-          "orijinal_sha256": "9414590ee1c2f74762610481320ffb6859e4fa37aed0ad1b19c1b010993d2e1b",
-          "kabul": [],
+          "sha256": "1f95ed93a0ae42c4eab383b5978ebd2e20543131a2b21075c12eedbe2e2fd5e7",
+          "orijinal_sha256": "4313726ca3d37dfda755c18e6c2722f5291de3a18540f842e356ac00a5011b62",
+          "kabul": [
+            "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca"
+          ],
           "delta_yolu": "delta/16.vcdiff",
-          "delta_sha256": "c3e6c1d64701ae3b68defa64141a0992c6bf7cc6e469227e01076f6113a76ce1"
+          "delta_sha256": "c907a2ac98ffb7a43092330df8838fa73e559d9d561a2b4f58eadc4ac279afa2"
         },
         {
           "hedef": "il2cpp_data/Metadata/global-metadata.dat",
-          "boyut": 16285872,
-          "sha256": "eea54815611d954d1135a34046d036cdf25a53299d0dea00ac0fbd015a9ee679",
-          "orijinal_sha256": "cc2070627546ea4ed878ea4396779d3904f9b9aa1197e63888c5708abc439802",
+          "boyut": 15104308,
+          "sha256": "d475cf560703384744e1a5a4238aa24b4421c06ee7e68b6f90b213fe2ea3b34b",
+          "orijinal_sha256": "acfd320155bc31363f73bf14ef53e918ab281794d781ae8127e500c371ba88e8",
           "kabul": [
             "7ef0beea027365fd18e16e2a74adfbf3f8ccd670471b7bf0b9b8357e5eabc7e3",
             "b6de21c55e03a93b94e8dbc4860d0b331e720889972015397b8ead478e703f20",
-            "bc95717290de9f80e1b9bd29edccc15b638ef30d065069e1ecbdbba262693d11"
+            "bc95717290de9f80e1b9bd29edccc15b638ef30d065069e1ecbdbba262693d11",
+            "eea54815611d954d1135a34046d036cdf25a53299d0dea00ac0fbd015a9ee679"
           ],
           "delta_yolu": "delta/17.vcdiff",
-          "delta_sha256": "4edaeefb0733fe59ffbf5edb6fd5faac5eaec4676958f416a4d26a1f1923a3de"
+          "delta_sha256": "aad86af44e985b5a7f7f0db62dcad920e8b17ff5c97cdd42deaffec3e6df5b81"
         },
         {
           "hedef": "level6",
           "boyut": 59968,
-          "sha256": "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c",
-          "orijinal_sha256": "0acfbe41046220038a7fe85c51ad4cd1a33c914011d881637d87bda2f6fb1dc1",
-          "kabul": [],
+          "sha256": "3c4f7c5e5d6d4b1060ed755c9d53551e6d2954729f8520d91018fad969d628a7",
+          "orijinal_sha256": "20ccdabcc78c028b3a10f402b6d8592da4a1ac18e83ce0917d1e7ab4fbea1177",
+          "kabul": [
+            "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c"
+          ],
           "delta_yolu": "delta/18.vcdiff",
-          "delta_sha256": "6848c02b6781352062c9062ed35c9f87ea2d60da62474d3c9cd8cc094fbf41a4"
+          "delta_sha256": "55cbd81a158dbd057be484443e767bc1c28f30b96ead791e1bede4d770ac6ef7"
         }
       ],
       "ekler": {
@@ -3906,8 +4156,8 @@
           {
             "hedef": "BepInEx/plugins/AutCeviriDuzeltme.dll",
             "paket_yolu": "ek/01_AutCeviriDuzeltme.dll",
-            "sha256": "4af857ca68dce9b0c4961debdc36b70558a81b0129ea5b74186b577da016b326",
-            "boyut": 24064
+            "sha256": "afd845213c7513b6c1568f56af1830e4b857c4b380c090eaedddf4ef37d6026f",
+            "boyut": 41984
           }
         ],
         "konsol": {
@@ -3930,14 +4180,14 @@
       "platform": "steam",
       "platform_adi": "Steam",
       "oyun_surumleri": [
-        "2026.9.29"
+        "2026.12.1"
       ],
-      "dosya": "atr-yama-2.6.0-steam.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.6.0/atr-yama-2.6.0-steam.zip",
-      "boyut": 1985033,
-      "sha256": "c1abc43cb11c6600671b78e27870b3c037d102a1977ae775bfb0ad5d7127fe0b",
-      "tarih": "2026-11-23",
-      "notlar": "Among Us Türkçe Yama v2.5. Yama artık yaklaşık 2 MB ve uygulamanın içinde geliyor; site ve uygulama güncellendi, ana menü logosu yenilendi. Desteklenen oyun sürümü: 2026.9.29. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "dosya": "atr-yama-2.7.0-steam.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.7.0/atr-yama-2.7.0-steam.zip",
+      "boyut": 2078307,
+      "sha256": "4c19d03e93c54c841072ef5d618efc6785d5c4ec18e4471c6d2c544cb69b8124",
+      "tarih": "2026-12-07",
+      "notlar": "Among Us Türkçe Yama v2.6. Haritalardaki oda tabelaları Türkçe, \"Rol Adları\" ayarı, kozmetik adları Türkçe, Ğ ve Ş düzeltmesi. Desteklenen oyun sürümü: 2026.12.1 (19.1). Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
           "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/cosmica_assets_all.bundle",
@@ -4044,104 +4294,6 @@
           ]
         },
         {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/cosmicubelny24_assets_all.bundle",
-          "boyut": 21620297,
-          "sha256": "b5d3ce60ac7a92ead3c73950c68b64f19bcdb947ecd26ec13d7337f9a8067640",
-          "orijinal_sha256": "661d856ba482fa38be7e38ef7fced34938439be0f658a8da8f2700434c7dcdaf",
-          "kabul": [
-            "65d353e34cf3a56ec62acbde1112a97c2f449312b9b634b5285cc58f044397b2",
-            "d2acc5c7d061d2885e3313fb207a1fa7c8e4e0f67a6f8fd1892c9717a2e3f7e2"
-          ],
-          "delta_yolu": "delta/01.vcdiff",
-          "delta_sha256": "bcd4aa880ea1db9ecc981682f896d7f3b231ec0cf4c95af7bf63d779c53a15cc",
-          "kaynak_bloklar": [
-            [
-              64,
-              1261,
-              2809,
-              3
-            ],
-            [
-              1328,
-              29593,
-              131072,
-              3
-            ],
-            [
-              30921,
-              57730,
-              131072,
-              3
-            ],
-            [
-              88651,
-              45656,
-              131072,
-              3
-            ],
-            [
-              134307,
-              104634,
-              131072,
-              3
-            ],
-            [
-              4434344,
-              50661,
-              131072,
-              3
-            ],
-            [
-              4841960,
-              40134,
-              131072,
-              3
-            ],
-            [
-              5535754,
-              57061,
-              131072,
-              3
-            ],
-            [
-              5592815,
-              78065,
-              131072,
-              3
-            ],
-            [
-              9844249,
-              51000,
-              131072,
-              3
-            ],
-            [
-              9895249,
-              38918,
-              131072,
-              3
-            ],
-            [
-              10075363,
-              21683,
-              131072,
-              3
-            ],
-            [
-              18035549,
-              48627,
-              131072,
-              3
-            ],
-            [
-              18084176,
-              38133,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
           "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/critrolecubeb_assets_all.bundle",
           "boyut": 20185046,
           "sha256": "12c6329a660d5dee6d265d54395d8d9ca1d73b67fc9492c28027f0bbddba23f7",
@@ -4150,7 +4302,7 @@
             "618f40a0db591b1f4f00a718c92c48df1b6f843a2b547ae2d56426a8bfbbf9b4",
             "d6a9cac5f00001676dd944643c92318e9a36ba48a852bad95ea6f79039bd4963"
           ],
-          "delta_yolu": "delta/02.vcdiff",
+          "delta_yolu": "delta/01.vcdiff",
           "delta_sha256": "3295281acd2184f041c278690101925d16fa3d95d50637d776f5d085f97a8888",
           "kaynak_bloklar": [
             [
@@ -4234,16 +4386,692 @@
           ]
         },
         {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/hanami_assets_all.bundle",
-          "boyut": 22975722,
-          "sha256": "27958dd41f8e165096a91738d2f1aad71df2e75e6ded792c5751e9d6bb5e58c7",
-          "orijinal_sha256": "97e4a4537cd63854f592ba2cce618728d70568c8e068841b1a391c7495c8b2ca",
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/kamurocho_assets_all.bundle",
+          "boyut": 34394634,
+          "sha256": "eaefb01d9c281eb548d312a7319c3310957648f3184b36accad809314e81722b",
+          "orijinal_sha256": "b0a4996c4cd46538ba22b975f6a3f99c671f6aad805ad01c99cad42a7a21d5f6",
           "kabul": [
-            "4b01860e1a294f1c3fd84d25be7df124237dbd3db579d259486ef980b6796483",
-            "e629b465c6fb48232173cefe6c406385c10e53bc13b26085e131620a01b4fa98"
+            "3e63bf1181421a2f338d9a8eb53455313063495d23c4fde452fcb5cd0ab951c2",
+            "ec014be8282618b8d5af7603727e07dea415c788dfb08eec296b4182b58312da"
+          ],
+          "delta_yolu": "delta/02.vcdiff",
+          "delta_sha256": "34a23c38e17639b39c5380d9011c9327c41d51932df68390e242f4d33b1455a1",
+          "kaynak_bloklar": [
+            [
+              64,
+              2589,
+              6089,
+              3
+            ],
+            [
+              2656,
+              30032,
+              131072,
+              3
+            ],
+            [
+              32688,
+              60631,
+              131072,
+              3
+            ],
+            [
+              93319,
+              76034,
+              131072,
+              3
+            ],
+            [
+              222264,
+              50459,
+              131072,
+              3
+            ],
+            [
+              384347,
+              50264,
+              131072,
+              3
+            ],
+            [
+              434611,
+              51503,
+              131072,
+              3
+            ],
+            [
+              5326673,
+              55826,
+              131072,
+              3
+            ],
+            [
+              5782829,
+              56718,
+              131072,
+              3
+            ],
+            [
+              6662346,
+              53740,
+              131072,
+              3
+            ],
+            [
+              6972091,
+              54198,
+              131072,
+              3
+            ],
+            [
+              7080555,
+              53771,
+              131072,
+              3
+            ],
+            [
+              7134326,
+              49955,
+              131072,
+              3
+            ],
+            [
+              11491606,
+              51548,
+              131072,
+              3
+            ],
+            [
+              11816291,
+              54497,
+              131072,
+              3
+            ],
+            [
+              12193746,
+              50238,
+              131072,
+              3
+            ],
+            [
+              20242289,
+              45314,
+              131072,
+              3
+            ],
+            [
+              20340943,
+              51344,
+              131072,
+              3
+            ],
+            [
+              20392287,
+              54776,
+              131072,
+              3
+            ],
+            [
+              20447063,
+              53242,
+              131072,
+              3
+            ],
+            [
+              20500305,
+              51579,
+              131072,
+              3
+            ],
+            [
+              20601425,
+              35651,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/pawsnclaws_assets_all.bundle",
+          "boyut": 30396889,
+          "sha256": "e5d00e6fc00e3a570a5c7c49a58596fe145d666fa53faa1ce97b1fa79ff9b730",
+          "orijinal_sha256": "bc2ea8abbc538423aedb6f68da56ff85d294be6e59fa208a19980aa06d8c900d",
+          "kabul": [
+            "6b81bcff63181eea26c4982e3270b6163403314831daeccaaf7b772caa02c5bd",
+            "d27e02360989fa22ecafcd7a3d01f66c3386ed26e89b32b1a747baea9b61e43f"
           ],
           "delta_yolu": "delta/03.vcdiff",
-          "delta_sha256": "2a2be1cd65d505d6be905f32ab0a92546de7f1566a2212879b3ad6f439608764",
+          "delta_sha256": "0c21e8f2c49ee09cb45daf5bbe6f58188d4c1e977ca96eded52df49d24e58ebc",
+          "kaynak_bloklar": [
+            [
+              64,
+              2305,
+              5399,
+              3
+            ],
+            [
+              2384,
+              29941,
+              131072,
+              3
+            ],
+            [
+              32325,
+              60380,
+              131072,
+              3
+            ],
+            [
+              92705,
+              75359,
+              131072,
+              3
+            ],
+            [
+              168064,
+              59402,
+              131072,
+              3
+            ],
+            [
+              227466,
+              50391,
+              131072,
+              3
+            ],
+            [
+              383863,
+              54825,
+              131072,
+              3
+            ],
+            [
+              438688,
+              53494,
+              131072,
+              3
+            ],
+            [
+              5329099,
+              51830,
+              131072,
+              3
+            ],
+            [
+              5788126,
+              43521,
+              131072,
+              3
+            ],
+            [
+              5831647,
+              52279,
+              131072,
+              3
+            ],
+            [
+              6644659,
+              53057,
+              131072,
+              3
+            ],
+            [
+              6956203,
+              53331,
+              131072,
+              3
+            ],
+            [
+              7063881,
+              49233,
+              131072,
+              3
+            ],
+            [
+              7113114,
+              51634,
+              131072,
+              3
+            ],
+            [
+              11472682,
+              52956,
+              131072,
+              3
+            ],
+            [
+              11525638,
+              56469,
+              131072,
+              3
+            ],
+            [
+              11736710,
+              53761,
+              131072,
+              3
+            ],
+            [
+              11842264,
+              52547,
+              131072,
+              3
+            ],
+            [
+              12108951,
+              47844,
+              131072,
+              3
+            ],
+            [
+              20256905,
+              51373,
+              131072,
+              3
+            ],
+            [
+              20308278,
+              54827,
+              131072,
+              3
+            ],
+            [
+              20363105,
+              53415,
+              131072,
+              3
+            ],
+            [
+              20416520,
+              48904,
+              131072,
+              3
+            ],
+            [
+              20517391,
+              34500,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/projectparasitecubeb_assets_all.bundle",
+          "boyut": 19484971,
+          "sha256": "31e1d547b8055a7753fb48a8ce07e3cc9c38895f1e5448830247c0934353fa38",
+          "orijinal_sha256": "22bc28a97e5969bc1955b35806d0fefedcfd4e999c6c9d2a7e446de90cbe9594",
+          "kabul": [
+            "a05fb1e14adc4287de4a85760aa229fd94bf4c73f9a94a72b7d4867cd23dcb89",
+            "ab1110ca491b9c6b0c3e9496467a28df3c60460356ee7c92addd6e0693e0689c"
+          ],
+          "delta_yolu": "delta/04.vcdiff",
+          "delta_sha256": "ca31367995288a835b784e515dc4ee8586ec060d962ad728d5e2c317afcc7f5c",
+          "kaynak_bloklar": [
+            [
+              64,
+              1012,
+              2239,
+              3
+            ],
+            [
+              1088,
+              29223,
+              131072,
+              3
+            ],
+            [
+              30311,
+              52207,
+              131072,
+              3
+            ],
+            [
+              82518,
+              112200,
+              131072,
+              3
+            ],
+            [
+              4339990,
+              50265,
+              131072,
+              3
+            ],
+            [
+              4747226,
+              38211,
+              131072,
+              3
+            ],
+            [
+              5089339,
+              41647,
+              131072,
+              3
+            ],
+            [
+              5410194,
+              37042,
+              131072,
+              3
+            ],
+            [
+              5447236,
+              116319,
+              131072,
+              3
+            ],
+            [
+              9658099,
+              42151,
+              131072,
+              3
+            ],
+            [
+              9700250,
+              25109,
+              131072,
+              3
+            ],
+            [
+              9864969,
+              99281,
+              131072,
+              3
+            ],
+            [
+              17796492,
+              38805,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/racingcubeb_assets_all.bundle",
+          "boyut": 19077958,
+          "sha256": "e3e2dd0af7a49d74e683ab4c8e6be053a4da06d042aabd40ffbd56c6654fc936",
+          "orijinal_sha256": "f97e995191085c5464d629fdd4b1fabab30445f86f06b8cb6cccdcb9edb94981",
+          "kabul": [
+            "609f26c17570de6199e2c7ad2427d8cc80aabff01a64c8dfe7d4b06f600e876d",
+            "7d99f5d32bffd5113eca369494de11c6903458902f5574a1251400512d934fa8"
+          ],
+          "delta_yolu": "delta/05.vcdiff",
+          "delta_sha256": "fe5c64c48e0d4cc588e5f503012208cca98964abdf546a832ac7d4d8a77506a0",
+          "kaynak_bloklar": [
+            [
+              64,
+              988,
+              2169,
+              3
+            ],
+            [
+              1056,
+              30006,
+              131072,
+              3
+            ],
+            [
+              31062,
+              55945,
+              131072,
+              3
+            ],
+            [
+              4296895,
+              40518,
+              131072,
+              3
+            ],
+            [
+              4337413,
+              50820,
+              131072,
+              3
+            ],
+            [
+              4734879,
+              45549,
+              131072,
+              3
+            ],
+            [
+              5390094,
+              85342,
+              131072,
+              3
+            ],
+            [
+              9640446,
+              32476,
+              131072,
+              3
+            ],
+            [
+              9813322,
+              76368,
+              131072,
+              3
+            ],
+            [
+              17741278,
+              32667,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/stardewb_assets_all.bundle",
+          "boyut": 19940808,
+          "sha256": "b442f671d97426e21a242bc2c10ecd23e563cb836d774f11311dda6dfdc3b321",
+          "orijinal_sha256": "8f353fcc94ad2483c89901f6c5e166d6f0dcf38bdf3a4bf01c2a7b2bc60d45d6",
+          "kabul": [
+            "57bbad303e48258bd83361b0c0d1845d44216cdf41d6a204a01e7fe2b22f9bb4",
+            "8fbcf5971de171e8e9324d53558df024f18698935d5c1d7d8a0b12790d09d150"
+          ],
+          "delta_yolu": "delta/06.vcdiff",
+          "delta_sha256": "901df749fb7e85a70be7317ef0efd0fd3b5d57d1e973b8e27f5af57d22e4fa9d",
+          "kaynak_bloklar": [
+            [
+              64,
+              1041,
+              2309,
+              3
+            ],
+            [
+              1120,
+              29488,
+              131072,
+              3
+            ],
+            [
+              30608,
+              57632,
+              131072,
+              3
+            ],
+            [
+              88240,
+              87106,
+              131072,
+              3
+            ],
+            [
+              4347707,
+              45985,
+              131072,
+              3
+            ],
+            [
+              4748245,
+              41774,
+              131072,
+              3
+            ],
+            [
+              5096888,
+              34609,
+              131072,
+              3
+            ],
+            [
+              5422240,
+              19432,
+              131072,
+              3
+            ],
+            [
+              5441672,
+              76330,
+              131072,
+              3
+            ],
+            [
+              9658713,
+              38624,
+              131072,
+              3
+            ],
+            [
+              9697337,
+              41125,
+              131072,
+              3
+            ],
+            [
+              9879456,
+              27069,
+              131072,
+              3
+            ],
+            [
+              17802928,
+              38289,
+              131072,
+              3
+            ],
+            [
+              17841217,
+              36237,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/cosmicubelny24_assets_all.bundle",
+          "boyut": 21620297,
+          "sha256": "0df2a48a7ffb0d290aa13169a085f650fd9899b89226416e09baf57d6273e08f",
+          "orijinal_sha256": "6c2b5d866d71f9520a5f7218703facdbd8869258dd668ed58e37bc6e1b391101",
+          "kabul": [
+            "1f0ae7e9cdac3aaace44752a787a8cde31f2e2134288cc7b362112e305644a1c",
+            "65d353e34cf3a56ec62acbde1112a97c2f449312b9b634b5285cc58f044397b2",
+            "b5d3ce60ac7a92ead3c73950c68b64f19bcdb947ecd26ec13d7337f9a8067640",
+            "d2acc5c7d061d2885e3313fb207a1fa7c8e4e0f67a6f8fd1892c9717a2e3f7e2"
+          ],
+          "delta_yolu": "delta/07.vcdiff",
+          "delta_sha256": "fdc796e48a92c9265fe6833db2f7b076948f43963f325c834e43e8312e06bc66",
+          "kaynak_bloklar": [
+            [
+              64,
+              1261,
+              2809,
+              3
+            ],
+            [
+              1328,
+              29593,
+              131072,
+              3
+            ],
+            [
+              30921,
+              57730,
+              131072,
+              3
+            ],
+            [
+              88651,
+              45656,
+              131072,
+              3
+            ],
+            [
+              134307,
+              104635,
+              131072,
+              3
+            ],
+            [
+              4434345,
+              50661,
+              131072,
+              3
+            ],
+            [
+              4841961,
+              40134,
+              131072,
+              3
+            ],
+            [
+              5535755,
+              57061,
+              131072,
+              3
+            ],
+            [
+              5592816,
+              78065,
+              131072,
+              3
+            ],
+            [
+              9844250,
+              51000,
+              131072,
+              3
+            ],
+            [
+              9895250,
+              38918,
+              131072,
+              3
+            ],
+            [
+              10075364,
+              21683,
+              131072,
+              3
+            ],
+            [
+              18035550,
+              48627,
+              131072,
+              3
+            ],
+            [
+              18084177,
+              38133,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/hanami_assets_all.bundle",
+          "boyut": 22975722,
+          "sha256": "73ed041cb4a40ee9748c5e56f3ad14865c111b7708d064eada0014e56779f330",
+          "orijinal_sha256": "7e0a51ee2d6dfdb44f467519143f1b1c18a40ebca4b2adf685b1c34e43c0522b",
+          "kabul": [
+            "27958dd41f8e165096a91738d2f1aad71df2e75e6ded792c5751e9d6bb5e58c7",
+            "4b01860e1a294f1c3fd84d25be7df124237dbd3db579d259486ef980b6796483",
+            "75a42dec7bd8fcdee55bc0614084fe1e5281ec183b5fdd28806dab7e648823a0",
+            "e629b465c6fb48232173cefe6c406385c10e53bc13b26085e131620a01b4fa98"
+          ],
+          "delta_yolu": "delta/08.vcdiff",
+          "delta_sha256": "f55dad094c17e97aa7d80bbd9ca3564d1574374dd7d6d8e0f1a9e31597966287",
           "kaynak_bloklar": [
             [
               64,
@@ -4340,18 +5168,20 @@
         {
           "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/initialcosmetics_assets_all.bundle",
           "boyut": 212113386,
-          "sha256": "da0b7c9b319a5a4af1b23a21b657b8b10cd2140fb6be36122bed622d8e7ca1e9",
-          "orijinal_sha256": "a7d4fb989bb0cb5d74c64236b02d601b100ed78bed97abcc1c88cd81052f7939",
+          "sha256": "e73410ff086e0376d33edc39b6a1df5e12a958cd487dc391b40235b42cb52586",
+          "orijinal_sha256": "142eca57c3b40624c43fce09073703494f49d4bfa9c9718871efd4a7426746d6",
           "kabul": [
+            "da0b7c9b319a5a4af1b23a21b657b8b10cd2140fb6be36122bed622d8e7ca1e9",
             "db96d3bbcdbad356e69b4cac5f136ab34959804f08e67daac0e7d8a10fbdb9db",
+            "df779225a1d493415f83f7c9914b7d2765f70412088b6d0d8f8645eed13eb527",
             "f607d6d40d83c64009115940f040bfc8ab6630db709461525076137256264e5f"
           ],
-          "delta_yolu": "delta/04.vcdiff",
-          "delta_sha256": "f96e048a7b1a2dbffdff3da173b9a74c26560acb5fabac0f01c63481a3f0aea0",
+          "delta_yolu": "delta/09.vcdiff",
+          "delta_sha256": "f1f496bf743b530630069cdd3776c9df6ae4841505db4e48a40940edb4d67308",
           "kaynak_bloklar": [
             [
               64,
-              22862,
+              22861,
               62009,
               3
             ],
@@ -4651,102 +5481,102 @@
             ],
             [
               39434613,
-              58549,
+              58551,
               131072,
               3
             ],
             [
-              40307966,
+              40307968,
               54786,
               131072,
               3
             ],
             [
-              42361279,
+              42361281,
               59805,
               131072,
               3
             ],
             [
-              43045200,
+              43045202,
               54498,
               131072,
               3
             ],
             [
-              43437126,
-              59963,
+              43437128,
+              59965,
               131072,
               3
             ],
             [
-              44014212,
+              44014216,
               56130,
               131072,
               3
             ],
             [
-              46291023,
+              46291027,
               56600,
               131072,
               3
             ],
             [
-              46402722,
+              46402726,
               57296,
               131072,
               3
             ],
             [
-              47089384,
+              47089388,
               58981,
               131072,
               3
             ],
             [
-              56448881,
+              56448885,
               59264,
               131072,
               3
             ],
             [
-              57853433,
+              57853437,
               61038,
               131072,
               3
             ],
             [
-              58549399,
+              58549403,
               57667,
               131072,
               3
             ],
             [
-              58838922,
+              58838926,
               57126,
               131072,
               3
             ],
             [
-              58896048,
+              58896052,
               54646,
               131072,
               3
             ],
             [
-              59691173,
+              59691177,
               59550,
               131072,
               3
             ],
             [
-              61059097,
+              61059101,
               56682,
               131072,
               3
             ],
             [
-              61227437,
+              61227441,
               53662,
               131072,
               3
@@ -4754,16 +5584,133 @@
           ]
         },
         {
+          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
+          "boyut": 3554842,
+          "sha256": "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
+          "orijinal_sha256": "0b5504393b6af244f2b9434c49a9f7f8d2cd5712737153aac3851ec531471cb6",
+          "kabul": [
+            "52c3b48724982e9696b4d938583516538cc65afea41da16a07955c4763e2039a"
+          ],
+          "delta_yolu": "delta/10.vcdiff",
+          "delta_sha256": "cfed7351657a61d59501642e0afd1dc2f0a05f0299f66fd2b3147a0fd81f47bb",
+          "kaynak_bloklar": [
+            [
+              64,
+              483,
+              983,
+              3
+            ],
+            [
+              560,
+              52724,
+              131072,
+              3
+            ],
+            [
+              53284,
+              52723,
+              131072,
+              3
+            ],
+            [
+              106007,
+              54490,
+              131072,
+              3
+            ],
+            [
+              160497,
+              54620,
+              131072,
+              3
+            ],
+            [
+              215117,
+              53721,
+              131072,
+              3
+            ],
+            [
+              361614,
+              48077,
+              131072,
+              3
+            ],
+            [
+              517698,
+              53634,
+              131072,
+              3
+            ],
+            [
+              737905,
+              54305,
+              131072,
+              3
+            ],
+            [
+              792210,
+              50577,
+              131072,
+              3
+            ],
+            [
+              842787,
+              51751,
+              131072,
+              3
+            ],
+            [
+              993136,
+              52432,
+              131072,
+              3
+            ],
+            [
+              1045568,
+              56247,
+              131072,
+              3
+            ],
+            [
+              1153858,
+              53399,
+              131072,
+              3
+            ],
+            [
+              1207257,
+              51865,
+              131072,
+              3
+            ],
+            [
+              1259122,
+              58859,
+              131072,
+              3
+            ],
+            [
+              1317981,
+              48891,
+              131072,
+              3
+            ]
+          ]
+        },
+        {
           "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/initialmaps_assets_all.bundle",
-          "boyut": 182675535,
-          "sha256": "fb8e38487a9e7343d67eb0c890115b238cad7000de76809b9f3732801853811d",
+          "boyut": 187225105,
+          "sha256": "e0eae2d432c32787a2def55d1df73e6edb18d07bc7e779386aa63ad7c39ca02f",
           "orijinal_sha256": "204fc4bde5ac246e7aaa223c571095cd72721511d41514b0c5f3361638407082",
           "kabul": [
             "619ebcc3f1084a62b576b01271e0b9946f6111e89a1a89d6c3c5cae405439d3a",
-            "9e3f71069eb5a48de925b9bd7246ad76a65e00607ed0fae6116d96f90979c0dc"
+            "9e3f71069eb5a48de925b9bd7246ad76a65e00607ed0fae6116d96f90979c0dc",
+            "edf51a40909bb61b2aeb32fdc2b546ebffd9f4425807e70dcdf68a6c7935e789",
+            "fb8e38487a9e7343d67eb0c890115b238cad7000de76809b9f3732801853811d"
           ],
-          "delta_yolu": "delta/05.vcdiff",
-          "delta_sha256": "115b7d4f1605e02683082a783dbf52f1c08d4e2f57c593a7c7463f3c52d4908f",
+          "delta_yolu": "delta/11.vcdiff",
+          "delta_sha256": "6c483891db1caf42ac049b17a8626ea8de102ae3901fa85208da1407e61b9e47",
           "kaynak_bloklar": [
             [
               64,
@@ -5862,776 +6809,324 @@
               27722,
               131072,
               3
-            ]
-          ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/kamurocho_assets_all.bundle",
-          "boyut": 34394634,
-          "sha256": "eaefb01d9c281eb548d312a7319c3310957648f3184b36accad809314e81722b",
-          "orijinal_sha256": "b0a4996c4cd46538ba22b975f6a3f99c671f6aad805ad01c99cad42a7a21d5f6",
-          "kabul": [
-            "3e63bf1181421a2f338d9a8eb53455313063495d23c4fde452fcb5cd0ab951c2",
-            "ec014be8282618b8d5af7603727e07dea415c788dfb08eec296b4182b58312da"
-          ],
-          "delta_yolu": "delta/06.vcdiff",
-          "delta_sha256": "34a23c38e17639b39c5380d9011c9327c41d51932df68390e242f4d33b1455a1",
-          "kaynak_bloklar": [
-            [
-              64,
-              2589,
-              6089,
-              3
             ],
             [
-              2656,
-              30032,
+              51344719,
+              1365,
               131072,
               3
             ],
             [
-              32688,
-              60631,
+              51346084,
+              1969,
               131072,
               3
             ],
             [
-              93319,
-              76034,
+              52569401,
+              3923,
               131072,
               3
             ],
             [
-              222264,
-              50459,
+              52573324,
+              3129,
               131072,
               3
             ],
             [
-              384347,
-              50264,
+              52576453,
+              2315,
               131072,
               3
             ],
             [
-              434611,
-              51503,
+              59705408,
+              17610,
               131072,
               3
             ],
             [
-              5326673,
-              55826,
+              59805762,
+              30885,
               131072,
               3
             ],
             [
-              5782829,
-              56718,
+              59836647,
+              28457,
               131072,
               3
             ],
             [
-              6662346,
-              53740,
+              59921188,
+              28733,
               131072,
               3
             ],
             [
-              6972091,
-              54198,
+              59949921,
+              22127,
               131072,
               3
             ],
             [
-              7080555,
-              53771,
+              60064299,
+              17724,
               131072,
               3
             ],
             [
-              7134326,
-              49955,
+              62390975,
+              35735,
               131072,
               3
             ],
             [
-              11491606,
-              51548,
+              69971929,
+              31767,
               131072,
               3
             ],
             [
-              11816291,
-              54497,
+              70003696,
+              16869,
               131072,
               3
             ],
             [
-              12193746,
-              50238,
+              70952360,
+              7915,
               131072,
               3
             ],
             [
-              20242289,
-              45314,
+              70960275,
+              9704,
               131072,
               3
             ],
             [
-              20340943,
-              51344,
+              70969979,
+              8885,
               131072,
               3
             ],
             [
-              20392287,
-              54776,
+              82824417,
+              24306,
               131072,
               3
             ],
             [
-              20447063,
-              53242,
+              83075648,
+              26146,
               131072,
               3
             ],
             [
-              20500305,
-              51579,
+              83123667,
+              27914,
               131072,
               3
             ],
             [
-              20601425,
-              35651,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/pawsnclaws_assets_all.bundle",
-          "boyut": 30396889,
-          "sha256": "e5d00e6fc00e3a570a5c7c49a58596fe145d666fa53faa1ce97b1fa79ff9b730",
-          "orijinal_sha256": "bc2ea8abbc538423aedb6f68da56ff85d294be6e59fa208a19980aa06d8c900d",
-          "kabul": [
-            "6b81bcff63181eea26c4982e3270b6163403314831daeccaaf7b772caa02c5bd",
-            "d27e02360989fa22ecafcd7a3d01f66c3386ed26e89b32b1a747baea9b61e43f"
-          ],
-          "delta_yolu": "delta/07.vcdiff",
-          "delta_sha256": "0c21e8f2c49ee09cb45daf5bbe6f58188d4c1e977ca96eded52df49d24e58ebc",
-          "kaynak_bloklar": [
-            [
-              64,
-              2305,
-              5399,
-              3
-            ],
-            [
-              2384,
-              29941,
+              83151581,
+              26367,
               131072,
               3
             ],
             [
-              32325,
-              60380,
+              83253945,
+              22959,
               131072,
               3
             ],
             [
-              92705,
-              75359,
+              83325650,
+              18840,
               131072,
               3
             ],
             [
-              168064,
-              59402,
+              83344490,
+              20688,
               131072,
               3
             ],
             [
-              227466,
-              50391,
+              83365178,
+              18052,
               131072,
               3
             ],
             [
-              383863,
-              54825,
+              90047817,
+              17415,
               131072,
               3
             ],
             [
-              438688,
-              53494,
+              90065232,
+              19201,
               131072,
               3
             ],
             [
-              5329099,
-              51830,
+              91089835,
+              10377,
               131072,
               3
             ],
             [
-              5788126,
-              43521,
+              91100212,
+              9705,
               131072,
               3
             ],
             [
-              5831647,
-              52279,
+              92435375,
+              4630,
               131072,
               3
             ],
             [
-              6644659,
-              53057,
+              92440005,
+              4770,
               131072,
               3
             ],
             [
-              6956203,
-              53331,
+              92444775,
+              1930,
               131072,
               3
             ],
             [
-              7063881,
-              49233,
+              92456622,
+              5621,
               131072,
               3
             ],
             [
-              7113114,
-              51634,
+              92462243,
+              1615,
               131072,
               3
             ],
             [
-              11472682,
-              52956,
+              95158825,
+              18931,
               131072,
               3
             ],
             [
-              11525638,
-              56469,
+              95177756,
+              4698,
               131072,
               3
             ],
             [
-              11736710,
-              53761,
+              95182454,
+              1950,
               131072,
               3
             ],
             [
-              11842264,
-              52547,
+              95194252,
+              5741,
               131072,
               3
             ],
             [
-              12108951,
-              47844,
-              131072,
-              3
-            ],
-            [
-              20256905,
-              51373,
-              131072,
-              3
-            ],
-            [
-              20308278,
-              54827,
-              131072,
-              3
-            ],
-            [
-              20363105,
-              53415,
-              131072,
-              3
-            ],
-            [
-              20416520,
-              48904,
-              131072,
-              3
-            ],
-            [
-              20517391,
-              34500,
+              95199993,
+              1270,
               131072,
               3
             ]
           ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/projectparasitecubeb_assets_all.bundle",
-          "boyut": 19484971,
-          "sha256": "31e1d547b8055a7753fb48a8ce07e3cc9c38895f1e5448830247c0934353fa38",
-          "orijinal_sha256": "22bc28a97e5969bc1955b35806d0fefedcfd4e999c6c9d2a7e446de90cbe9594",
-          "kabul": [
-            "a05fb1e14adc4287de4a85760aa229fd94bf4c73f9a94a72b7d4867cd23dcb89",
-            "ab1110ca491b9c6b0c3e9496467a28df3c60460356ee7c92addd6e0693e0689c"
-          ],
-          "delta_yolu": "delta/08.vcdiff",
-          "delta_sha256": "ca31367995288a835b784e515dc4ee8586ec060d962ad728d5e2c317afcc7f5c",
-          "kaynak_bloklar": [
-            [
-              64,
-              1012,
-              2239,
-              3
-            ],
-            [
-              1088,
-              29223,
-              131072,
-              3
-            ],
-            [
-              30311,
-              52207,
-              131072,
-              3
-            ],
-            [
-              82518,
-              112200,
-              131072,
-              3
-            ],
-            [
-              4339990,
-              50265,
-              131072,
-              3
-            ],
-            [
-              4747226,
-              38211,
-              131072,
-              3
-            ],
-            [
-              5089339,
-              41647,
-              131072,
-              3
-            ],
-            [
-              5410194,
-              37042,
-              131072,
-              3
-            ],
-            [
-              5447236,
-              116319,
-              131072,
-              3
-            ],
-            [
-              9658099,
-              42151,
-              131072,
-              3
-            ],
-            [
-              9700250,
-              25109,
-              131072,
-              3
-            ],
-            [
-              9864969,
-              99281,
-              131072,
-              3
-            ],
-            [
-              17796492,
-              38805,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/racingcubeb_assets_all.bundle",
-          "boyut": 19077958,
-          "sha256": "e3e2dd0af7a49d74e683ab4c8e6be053a4da06d042aabd40ffbd56c6654fc936",
-          "orijinal_sha256": "f97e995191085c5464d629fdd4b1fabab30445f86f06b8cb6cccdcb9edb94981",
-          "kabul": [
-            "609f26c17570de6199e2c7ad2427d8cc80aabff01a64c8dfe7d4b06f600e876d",
-            "7d99f5d32bffd5113eca369494de11c6903458902f5574a1251400512d934fa8"
-          ],
-          "delta_yolu": "delta/09.vcdiff",
-          "delta_sha256": "fe5c64c48e0d4cc588e5f503012208cca98964abdf546a832ac7d4d8a77506a0",
-          "kaynak_bloklar": [
-            [
-              64,
-              988,
-              2169,
-              3
-            ],
-            [
-              1056,
-              30006,
-              131072,
-              3
-            ],
-            [
-              31062,
-              55945,
-              131072,
-              3
-            ],
-            [
-              4296895,
-              40518,
-              131072,
-              3
-            ],
-            [
-              4337413,
-              50820,
-              131072,
-              3
-            ],
-            [
-              4734879,
-              45549,
-              131072,
-              3
-            ],
-            [
-              5390094,
-              85342,
-              131072,
-              3
-            ],
-            [
-              9640446,
-              32476,
-              131072,
-              3
-            ],
-            [
-              9813322,
-              76368,
-              131072,
-              3
-            ],
-            [
-              17741278,
-              32667,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/stardewb_assets_all.bundle",
-          "boyut": 19940808,
-          "sha256": "b442f671d97426e21a242bc2c10ecd23e563cb836d774f11311dda6dfdc3b321",
-          "orijinal_sha256": "8f353fcc94ad2483c89901f6c5e166d6f0dcf38bdf3a4bf01c2a7b2bc60d45d6",
-          "kabul": [
-            "57bbad303e48258bd83361b0c0d1845d44216cdf41d6a204a01e7fe2b22f9bb4",
-            "8fbcf5971de171e8e9324d53558df024f18698935d5c1d7d8a0b12790d09d150"
-          ],
-          "delta_yolu": "delta/10.vcdiff",
-          "delta_sha256": "901df749fb7e85a70be7317ef0efd0fd3b5d57d1e973b8e27f5af57d22e4fa9d",
-          "kaynak_bloklar": [
-            [
-              64,
-              1041,
-              2309,
-              3
-            ],
-            [
-              1120,
-              29488,
-              131072,
-              3
-            ],
-            [
-              30608,
-              57632,
-              131072,
-              3
-            ],
-            [
-              88240,
-              87106,
-              131072,
-              3
-            ],
-            [
-              4347707,
-              45985,
-              131072,
-              3
-            ],
-            [
-              4748245,
-              41774,
-              131072,
-              3
-            ],
-            [
-              5096888,
-              34609,
-              131072,
-              3
-            ],
-            [
-              5422240,
-              19432,
-              131072,
-              3
-            ],
-            [
-              5441672,
-              76330,
-              131072,
-              3
-            ],
-            [
-              9658713,
-              38624,
-              131072,
-              3
-            ],
-            [
-              9697337,
-              41125,
-              131072,
-              3
-            ],
-            [
-              9879456,
-              27069,
-              131072,
-              3
-            ],
-            [
-              17802928,
-              38289,
-              131072,
-              3
-            ],
-            [
-              17841217,
-              36237,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
-          "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/referencedatagroup_assets_all_320c85f5292e8c3d98eff4ef6c218ef3.bundle",
-          "boyut": 3651184,
-          "sha256": "5b550da670bb4b21401a46cb21fd7bdaedd66305dad1d4063814980b9bb91176",
-          "orijinal_sha256": "08fc5f3149e94f3ad0ef9cb1c77b29772ab02a9af6d7e5ae62bb4a557302efc7",
-          "kabul": [
-            "73f5b5105eb5ccbd1614e2ebe90b658711a19492744e9f52b28e2788cef7572b",
-            "f7e7b6e0a120217f954f60d4bcd473f32907a80ff36e264e6ff6d47a1a21c18b"
-          ],
-          "delta_yolu": "delta/11.vcdiff",
-          "delta_sha256": "5cd4846301c5780f81532c6def3b526b0c330065ce7952a31e99330e38a6a4b8",
-          "kaynak_bloklar": [
-            [
-              64,
-              488,
-              983,
-              3
-            ],
-            [
-              560,
-              52412,
-              131072,
-              3
-            ],
-            [
-              52972,
-              52779,
-              131072,
-              3
-            ],
-            [
-              105751,
-              54437,
-              131072,
-              3
-            ],
-            [
-              160188,
-              54546,
-              131072,
-              3
-            ],
-            [
-              214734,
-              54339,
-              131072,
-              3
-            ],
-            [
-              360719,
-              48691,
-              131072,
-              3
-            ],
-            [
-              517233,
-              53060,
-              131072,
-              3
-            ],
-            [
-              738717,
-              53818,
-              131072,
-              3
-            ],
-            [
-              792535,
-              52346,
-              131072,
-              3
-            ],
-            [
-              844881,
-              49984,
-              131072,
-              3
-            ],
-            [
-              952074,
-              39533,
-              131072,
-              3
-            ],
-            [
-              991607,
-              53334,
-              131072,
-              3
-            ],
-            [
-              1044941,
-              56642,
-              131072,
-              3
-            ],
-            [
-              1101583,
-              52825,
-              131072,
-              3
-            ],
-            [
-              1154408,
-              53483,
-              131072,
-              3
-            ],
-            [
-              1207891,
-              53708,
-              131072,
-              3
-            ],
-            [
-              1319241,
-              38570,
-              131072,
-              3
-            ]
-          ]
-        },
-        {
-          "hedef": "level2",
-          "boyut": 1897344,
-          "sha256": "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db",
-          "orijinal_sha256": "e0123a5bc597b2da80b9918084dbda4119f8076c9205030562394e0741cfc1fc",
-          "kabul": [],
-          "delta_yolu": "delta/12.vcdiff",
-          "delta_sha256": "8ce56f4f3072981f5f02c11f4f9454201e698e7d354232a49efcd9a1fbec32b3"
         },
         {
           "hedef": "resources.assets",
-          "boyut": 52823496,
-          "sha256": "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
-          "orijinal_sha256": "bc62750eae6f37eceee92155cac49431cce4ed31daf54897066382cd95bcc642",
+          "boyut": 52822568,
+          "sha256": "42f8188a0ba6bc91fb80656db73c92fafa9ffde1f7979edb3454b64975498fd2",
+          "orijinal_sha256": "0a9e7d8a4244c2ada96d94972c723e7603021cf5b57529cfae8f9bea39c60da6",
           "kabul": [
+            "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
             "f2344a95e80e15b12d8ce13c710e9ae67c5ba0b9215bf321153ea94dc47e83ec"
           ],
+          "delta_yolu": "delta/12.vcdiff",
+          "delta_sha256": "6c41783f0657a9ef610315df392f29147781e6664d39de72ac8a831e4a7bf1d2"
+        },
+        {
+          "hedef": "level2",
+          "boyut": 1857280,
+          "sha256": "e40052488256abd2d4617d8170f19f0e8d8be876af6a705751edcd48f76b652d",
+          "orijinal_sha256": "fb20e480c2cb178b5922a5c407489f988a1c387b86084bd335453cc2dbd9a718",
+          "kabul": [
+            "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db"
+          ],
           "delta_yolu": "delta/13.vcdiff",
-          "delta_sha256": "37ca9e91551dac1fb38096a5aee1a489a9f22f77b9a456f3b85ea8073ad58400"
-        },
-        {
-          "hedef": "sharedassets2.assets",
-          "boyut": 11762384,
-          "sha256": "dc403d72234265074b2c8912f8e592dcbe4ecd73d16a748cee3620571920995a",
-          "orijinal_sha256": "3fe90a4026015848507edf890341ba49e27b0975d6b347974319cd1ec374d47c",
-          "kabul": [
-            "d888e51a814cf9b0debc168ed27959661b5c2dbbb62c0c937de885145d67ca86"
-          ],
-          "delta_yolu": "delta/14.vcdiff",
-          "delta_sha256": "486ea160e9b8d422fb6ed22429b51e29db5519b505a38638616a201516c7da37"
-        },
-        {
-          "hedef": "sharedassets2.assets.resS",
-          "boyut": 207612336,
-          "sha256": "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
-          "orijinal_sha256": "a331f5b80e43bc84c4ebf7e4783653b4c7b9df21126564e824ad27a0444926c6",
-          "kabul": [
-            "cb9f6edc303c9a5f8187fb944ac4bbd78a9f580b20814a0738968ce5e5d5f703"
-          ],
-          "delta_yolu": "delta/15.vcdiff",
-          "delta_sha256": "3b9a0b298d8f64f3279633cf34ce58d3a562d30ae47417ab42ffc5dde2dee4dc"
+          "delta_sha256": "470c52933f8f0d1cd1238bdbc22bbf8923d2d3a6aa1031cb5ab0e2ca3d0eda05"
         },
         {
           "hedef": "sharedassets9.assets",
           "boyut": 1926032,
-          "sha256": "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca",
-          "orijinal_sha256": "9414590ee1c2f74762610481320ffb6859e4fa37aed0ad1b19c1b010993d2e1b",
-          "kabul": [],
-          "delta_yolu": "delta/16.vcdiff",
-          "delta_sha256": "c3e6c1d64701ae3b68defa64141a0992c6bf7cc6e469227e01076f6113a76ce1"
-        },
-        {
-          "hedef": "il2cpp_data/Metadata/global-metadata.dat",
-          "boyut": 16748028,
-          "sha256": "b410a7158ab086e9a7331c669f66ba087574a15c77d766ce5e92cf6b007853c1",
-          "orijinal_sha256": "b840d45186788e683e42b6687d66f4147281903458ae1d842f7c01fd78543cb6",
+          "sha256": "1f95ed93a0ae42c4eab383b5978ebd2e20543131a2b21075c12eedbe2e2fd5e7",
+          "orijinal_sha256": "4313726ca3d37dfda755c18e6c2722f5291de3a18540f842e356ac00a5011b62",
           "kabul": [
-            "d75ff7c1526ffae914484a7a32907fba10f36f0793fe3ff0de77aa26c7bb7a06",
-            "f201e372a1cd5bd2eff99a47b3ea33672f71c7feade4fdb96dffbf001b647c70"
+            "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca"
           ],
-          "delta_yolu": "delta/17.vcdiff",
-          "delta_sha256": "c7854fbd0e67116337d7c1eeacc759e5e8c3179b90e2d0de911a6fe7916ae93a"
+          "delta_yolu": "delta/14.vcdiff",
+          "delta_sha256": "c907a2ac98ffb7a43092330df8838fa73e559d9d561a2b4f58eadc4ac279afa2"
         },
         {
           "hedef": "level6",
           "boyut": 59968,
-          "sha256": "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c",
-          "orijinal_sha256": "0acfbe41046220038a7fe85c51ad4cd1a33c914011d881637d87bda2f6fb1dc1",
-          "kabul": [],
+          "sha256": "3c4f7c5e5d6d4b1060ed755c9d53551e6d2954729f8520d91018fad969d628a7",
+          "orijinal_sha256": "20ccdabcc78c028b3a10f402b6d8592da4a1ac18e83ce0917d1e7ab4fbea1177",
+          "kabul": [
+            "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c"
+          ],
+          "delta_yolu": "delta/15.vcdiff",
+          "delta_sha256": "55cbd81a158dbd057be484443e767bc1c28f30b96ead791e1bede4d770ac6ef7"
+        },
+        {
+          "hedef": "sharedassets2.assets",
+          "boyut": 11758912,
+          "sha256": "be66051d11c8881a65189461f075a682f23a358ed8edc5fcd8de24eca6e66232",
+          "orijinal_sha256": "6d4d89e1a7823fb568cf0c2dca663c0cbffb03bc733f6431e6286adf8aa32dbb",
+          "kabul": [
+            "d888e51a814cf9b0debc168ed27959661b5c2dbbb62c0c937de885145d67ca86",
+            "dc403d72234265074b2c8912f8e592dcbe4ecd73d16a748cee3620571920995a"
+          ],
+          "delta_yolu": "delta/16.vcdiff",
+          "delta_sha256": "7933213f6566796436696d56abc6e589dff1bb909486e0954aa4ea4d24f0d226"
+        },
+        {
+          "hedef": "sharedassets2.assets.resS",
+          "boyut": 207612336,
+          "sha256": "9a0af2e00d028bc391a812d6753f85261536d39809fdd083c491dcf16874308b",
+          "orijinal_sha256": "e347f2147563342b98adefc25abd3b015c883e4cac678b8290881c6fa5ba4cd8",
+          "kabul": [
+            "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
+            "cb9f6edc303c9a5f8187fb944ac4bbd78a9f580b20814a0738968ce5e5d5f703"
+          ],
+          "delta_yolu": "delta/17.vcdiff",
+          "delta_sha256": "ca32366589ea562cc8d9139a0080047a43e0da49eff7c0c393c404458436b104"
+        },
+        {
+          "hedef": "il2cpp_data/Metadata/global-metadata.dat",
+          "boyut": 15566456,
+          "sha256": "ad32e447d95648ba4b657931cbd3382e7c416b56b51d82b55646e61733c4f318",
+          "orijinal_sha256": "f38b682197f55875a4f6360d1083f79944d80890bbe8fbc8304cc94b62db6b06",
+          "kabul": [
+            "b410a7158ab086e9a7331c669f66ba087574a15c77d766ce5e92cf6b007853c1",
+            "d75ff7c1526ffae914484a7a32907fba10f36f0793fe3ff0de77aa26c7bb7a06",
+            "f201e372a1cd5bd2eff99a47b3ea33672f71c7feade4fdb96dffbf001b647c70"
+          ],
           "delta_yolu": "delta/18.vcdiff",
-          "delta_sha256": "6848c02b6781352062c9062ed35c9f87ea2d60da62474d3c9cd8cc094fbf41a4"
+          "delta_sha256": "304cf4d129e9f6d71d2147457358eb8ac337d000bedf94240974c73e467adf80"
         }
       ],
       "ekler": {
@@ -7811,8 +8306,8 @@
           {
             "hedef": "BepInEx/plugins/AutCeviriDuzeltme.dll",
             "paket_yolu": "ek/01_AutCeviriDuzeltme.dll",
-            "sha256": "4af857ca68dce9b0c4961debdc36b70558a81b0129ea5b74186b577da016b326",
-            "boyut": 24064
+            "sha256": "afd845213c7513b6c1568f56af1830e4b857c4b380c090eaedddf4ef37d6026f",
+            "boyut": 41984
           }
         ],
         "konsol": {
@@ -7835,26 +8330,28 @@
       "platform": "msix",
       "platform_adi": "Microsoft Store / Xbox (MSIX)",
       "oyun_surumleri": [
-        "2026.9.29"
+        "2026.12.1"
       ],
-      "dosya": "atr-yama-2.6.0-msix.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.6.0/atr-yama-2.6.0-msix.zip",
-      "boyut": 1985116,
-      "sha256": "b0e149ff9acbb439b76a448fa62533482a1a437b8d4823511d6656adaa731952",
-      "tarih": "2026-11-23",
-      "notlar": "Among Us Türkçe Yama v2.5. Yama artık yaklaşık 2 MB ve uygulamanın içinde geliyor; site ve uygulama güncellendi, ana menü logosu yenilendi. Desteklenen oyun sürümü: 2026.9.29. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "dosya": "atr-yama-2.7.0-msix.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.7.0/atr-yama-2.7.0-msix.zip",
+      "boyut": 2079172,
+      "sha256": "a5b6fe6486de3c85ede71bab5cc53631c951fbca9991332e3aa5c999a28825ce",
+      "tarih": "2026-12-07",
+      "notlar": "Among Us Türkçe Yama v2.6. Haritalardaki oda tabelaları Türkçe, \"Rol Adları\" ayarı, kozmetik adları Türkçe, Ğ ve Ş düzeltmesi. Desteklenen oyun sürümü: 2026.12.1 (19.1). Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/initialmaps_assets_all.bundle",
-          "boyut": 182675535,
-          "sha256": "91a2451d7dac1a6bf9898903ea8d25ab7993b6f9324f92100841b20d0747d640",
+          "boyut": 187225105,
+          "sha256": "e0eae2d432c32787a2def55d1df73e6edb18d07bc7e779386aa63ad7c39ca02f",
           "orijinal_sha256": "f74ac2eecbd641ab4b09f4e469dd920a65178ebde76aaa4c3ab8281adc2e46c7",
           "kabul": [
             "3ecca4c8597b7a71bbdc766f0c0d3d4addc3e8d80d8d2c498cc0482f4bf05a9a",
-            "9700a9d4239b6e718a5748e07c11bb6cb8244a46851f8cb598beed950d52274a"
+            "91a2451d7dac1a6bf9898903ea8d25ab7993b6f9324f92100841b20d0747d640",
+            "9700a9d4239b6e718a5748e07c11bb6cb8244a46851f8cb598beed950d52274a",
+            "edf51a40909bb61b2aeb32fdc2b546ebffd9f4425807e70dcdf68a6c7935e789"
           ],
           "delta_yolu": "delta/00.vcdiff",
-          "delta_sha256": "3ea152ecb3b731bd45034f9698b708d5410e036d7fc8c7e6f1f56474f42bed19",
+          "delta_sha256": "8efe1fde61cdb632470f7915a6e50acd39471e6788f62d7d29750967d63c0517",
           "kaynak_bloklar": [
             [
               64,
@@ -8953,126 +9450,353 @@
               27722,
               131072,
               3
+            ],
+            [
+              51344720,
+              1365,
+              131072,
+              3
+            ],
+            [
+              51346085,
+              1969,
+              131072,
+              3
+            ],
+            [
+              52569402,
+              3923,
+              131072,
+              3
+            ],
+            [
+              52573325,
+              3129,
+              131072,
+              3
+            ],
+            [
+              52576454,
+              2315,
+              131072,
+              3
+            ],
+            [
+              59705409,
+              17610,
+              131072,
+              3
+            ],
+            [
+              59805763,
+              30885,
+              131072,
+              3
+            ],
+            [
+              59836648,
+              28457,
+              131072,
+              3
+            ],
+            [
+              59921189,
+              28733,
+              131072,
+              3
+            ],
+            [
+              59949922,
+              22127,
+              131072,
+              3
+            ],
+            [
+              60064300,
+              17724,
+              131072,
+              3
+            ],
+            [
+              62390976,
+              35735,
+              131072,
+              3
+            ],
+            [
+              69971930,
+              31767,
+              131072,
+              3
+            ],
+            [
+              70003697,
+              16869,
+              131072,
+              3
+            ],
+            [
+              70952361,
+              7915,
+              131072,
+              3
+            ],
+            [
+              70960276,
+              9704,
+              131072,
+              3
+            ],
+            [
+              70969980,
+              8885,
+              131072,
+              3
+            ],
+            [
+              82824418,
+              24306,
+              131072,
+              3
+            ],
+            [
+              83075649,
+              26146,
+              131072,
+              3
+            ],
+            [
+              83123668,
+              27914,
+              131072,
+              3
+            ],
+            [
+              83151582,
+              26367,
+              131072,
+              3
+            ],
+            [
+              83253946,
+              22959,
+              131072,
+              3
+            ],
+            [
+              83325651,
+              18840,
+              131072,
+              3
+            ],
+            [
+              83344491,
+              20688,
+              131072,
+              3
+            ],
+            [
+              83365179,
+              18052,
+              131072,
+              3
+            ],
+            [
+              90047818,
+              17415,
+              131072,
+              3
+            ],
+            [
+              90065233,
+              19201,
+              131072,
+              3
+            ],
+            [
+              91089836,
+              10377,
+              131072,
+              3
+            ],
+            [
+              91100213,
+              9705,
+              131072,
+              3
+            ],
+            [
+              92435376,
+              4630,
+              131072,
+              3
+            ],
+            [
+              92440006,
+              4770,
+              131072,
+              3
+            ],
+            [
+              92444776,
+              1930,
+              131072,
+              3
+            ],
+            [
+              92456623,
+              5621,
+              131072,
+              3
+            ],
+            [
+              92462244,
+              1615,
+              131072,
+              3
+            ],
+            [
+              95158826,
+              18931,
+              131072,
+              3
+            ],
+            [
+              95177757,
+              4698,
+              131072,
+              3
+            ],
+            [
+              95182455,
+              1950,
+              131072,
+              3
+            ],
+            [
+              95194253,
+              5741,
+              131072,
+              3
+            ],
+            [
+              95199994,
+              1270,
+              131072,
+              3
             ]
           ]
         },
         {
-          "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/referencedatagroup_assets_all_320c85f5292e8c3d98eff4ef6c218ef3.bundle",
-          "boyut": 3651197,
-          "sha256": "19f4b573e38f2c9376921ae9ecdfd7c9e1328fd1a6f4033d074d47f171b6abc8",
-          "orijinal_sha256": "17eca4067beeb52a8433f3406b40aea2288dd3bc261361365f68860300422369",
+          "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
+          "boyut": 3554842,
+          "sha256": "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
+          "orijinal_sha256": "5aa735de8d7590429299ac8c6b8d30558a41f362fa5f59f7d53046dbf96a51b8",
           "kabul": [
-            "6b88a7f74ba672ee44a923091054a5c227f42973ffaaddceaaa08d02b32c8ef0",
-            "bfcd6cdbe898ffd755260ba7fa61272e161634009a70db0c31193e1a5c7b48e0"
+            "52c3b48724982e9696b4d938583516538cc65afea41da16a07955c4763e2039a"
           ],
           "delta_yolu": "delta/01.vcdiff",
-          "delta_sha256": "78706e9da9b25284cd6de1cf0b4a069d1a99e98a657774016baa0b1313fa5409",
+          "delta_sha256": "1055ad1715b423ccb96f2796663de55d9f0a3aac1bb4fd8323732d178b0e921a",
           "kaynak_bloklar": [
             [
               64,
-              488,
+              479,
               983,
               3
             ],
             [
-              560,
-              52411,
+              544,
+              52723,
               131072,
               3
             ],
             [
-              52971,
-              52779,
+              53267,
+              52723,
               131072,
               3
             ],
             [
-              105750,
-              54437,
+              105990,
+              54490,
               131072,
               3
             ],
             [
-              160187,
-              54546,
+              160480,
+              54620,
               131072,
               3
             ],
             [
-              214733,
-              54339,
+              215100,
+              53721,
               131072,
               3
             ],
             [
-              360718,
-              48691,
+              361597,
+              48077,
               131072,
               3
             ],
             [
-              517232,
-              53060,
+              517681,
+              53634,
               131072,
               3
             ],
             [
-              738716,
-              53818,
+              737888,
+              54305,
               131072,
               3
             ],
             [
-              792534,
-              52346,
+              792193,
+              50577,
               131072,
               3
             ],
             [
-              844880,
-              49984,
+              842770,
+              51751,
               131072,
               3
             ],
             [
-              952073,
-              39533,
+              993119,
+              52432,
               131072,
               3
             ],
             [
-              991606,
-              53334,
+              1045551,
+              56247,
               131072,
               3
             ],
             [
-              1044940,
-              56642,
+              1153841,
+              53399,
               131072,
               3
             ],
             [
-              1101582,
-              52825,
+              1207240,
+              51865,
               131072,
               3
             ],
             [
-              1154407,
-              53483,
+              1259105,
+              58859,
               131072,
               3
             ],
             [
-              1207890,
-              53708,
-              131072,
-              3
-            ],
-            [
-              1319240,
-              38570,
+              1317964,
+              48891,
               131072,
               3
             ]
@@ -9080,78 +9804,87 @@
         },
         {
           "hedef": "il2cpp_data/Metadata/global-metadata.dat",
-          "boyut": 16408976,
-          "sha256": "2115c31a94e84529c740427b50b03ace7251aae1b6fe48fd6f9ca5834d536d02",
-          "orijinal_sha256": "e18913a6796940ea6d7ef92a6f3bf91e6c999567648c437d7aebbca26978e63d",
+          "boyut": 15227652,
+          "sha256": "c24b99ede9cd737634a22bbde2ac0bb076698a16f51ea94f1cd3ca2167e23da9",
+          "orijinal_sha256": "37648013de4f7266d536a28d41e386573cfbbf727293d59a0c6efd39cef84d67",
           "kabul": [
             "1733575a298ab2d032ffd41d765b9d6dd74dce89847a26e98b036bc1f414a514",
+            "2115c31a94e84529c740427b50b03ace7251aae1b6fe48fd6f9ca5834d536d02",
             "ef5dbf7befcd157662e9b32180eafa9741bebc2ce6fdd90d0bd14c9fe1e41f34"
           ],
           "delta_yolu": "delta/02.vcdiff",
-          "delta_sha256": "c19cbbeb5bac0b0494f3566afc6b4a3979161c55a8b7f30a26db3ffcc62d8e81"
+          "delta_sha256": "eb9609374277f537092efffc7bfd6e183c7da6787dbcada26a8bff529b7003eb"
         },
         {
           "hedef": "level2",
-          "boyut": 1897344,
-          "sha256": "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db",
-          "orijinal_sha256": "e0123a5bc597b2da80b9918084dbda4119f8076c9205030562394e0741cfc1fc",
-          "kabul": [],
+          "boyut": 1857280,
+          "sha256": "e40052488256abd2d4617d8170f19f0e8d8be876af6a705751edcd48f76b652d",
+          "orijinal_sha256": "fb20e480c2cb178b5922a5c407489f988a1c387b86084bd335453cc2dbd9a718",
+          "kabul": [
+            "7f28871a9fc75feba0d9304bad866524d3275784bf948f9a6dde0791aef6d6db"
+          ],
           "delta_yolu": "delta/03.vcdiff",
-          "delta_sha256": "8ce56f4f3072981f5f02c11f4f9454201e698e7d354232a49efcd9a1fbec32b3"
+          "delta_sha256": "470c52933f8f0d1cd1238bdbc22bbf8923d2d3a6aa1031cb5ab0e2ca3d0eda05"
         },
         {
           "hedef": "resources.assets",
-          "boyut": 52823496,
-          "sha256": "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
-          "orijinal_sha256": "bc62750eae6f37eceee92155cac49431cce4ed31daf54897066382cd95bcc642",
+          "boyut": 52822568,
+          "sha256": "42f8188a0ba6bc91fb80656db73c92fafa9ffde1f7979edb3454b64975498fd2",
+          "orijinal_sha256": "0a9e7d8a4244c2ada96d94972c723e7603021cf5b57529cfae8f9bea39c60da6",
           "kabul": [
+            "2a34d6aa46ba71444c9ac4f51e4ad5d9b5ac6bf5196c9995538831f380e3c9f9",
             "f2344a95e80e15b12d8ce13c710e9ae67c5ba0b9215bf321153ea94dc47e83ec"
           ],
           "delta_yolu": "delta/04.vcdiff",
-          "delta_sha256": "37ca9e91551dac1fb38096a5aee1a489a9f22f77b9a456f3b85ea8073ad58400"
+          "delta_sha256": "6c41783f0657a9ef610315df392f29147781e6664d39de72ac8a831e4a7bf1d2"
         },
         {
           "hedef": "sharedassets2.assets",
-          "boyut": 11762384,
-          "sha256": "bb3c90fa5eb045d8e6cddcce7b0bb12b9d413332382906f41e581e9bc493ea0f",
-          "orijinal_sha256": "40301f1568a84664566b4d548e2904ddffc9145b5ee5a5c796e9021ebb881893",
+          "boyut": 11758912,
+          "sha256": "be66051d11c8881a65189461f075a682f23a358ed8edc5fcd8de24eca6e66232",
+          "orijinal_sha256": "6d4d89e1a7823fb568cf0c2dca663c0cbffb03bc733f6431e6286adf8aa32dbb",
           "kabul": [
+            "bb3c90fa5eb045d8e6cddcce7b0bb12b9d413332382906f41e581e9bc493ea0f",
             "bb9e383d7ef92847dfb4219b30fe48823afb11d6ad6116d3163c3c5c08e4282b"
           ],
           "delta_yolu": "delta/05.vcdiff",
-          "delta_sha256": "2c1a7209226e5ce86d8d7ea9deb9b7a98cb8bd72b9501aedffd0c61201c3aabe"
+          "delta_sha256": "7933213f6566796436696d56abc6e589dff1bb909486e0954aa4ea4d24f0d226"
         },
         {
           "hedef": "sharedassets2.assets.resS",
           "boyut": 207612336,
-          "sha256": "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
-          "orijinal_sha256": "a331f5b80e43bc84c4ebf7e4783653b4c7b9df21126564e824ad27a0444926c6",
+          "sha256": "9a0af2e00d028bc391a812d6753f85261536d39809fdd083c491dcf16874308b",
+          "orijinal_sha256": "e347f2147563342b98adefc25abd3b015c883e4cac678b8290881c6fa5ba4cd8",
           "kabul": [
+            "5ca5878233d1c80ac029e13531a9cd81269acab1c51964858484850373e32434",
             "cb9f6edc303c9a5f8187fb944ac4bbd78a9f580b20814a0738968ce5e5d5f703"
           ],
           "delta_yolu": "delta/06.vcdiff",
-          "delta_sha256": "3b9a0b298d8f64f3279633cf34ce58d3a562d30ae47417ab42ffc5dde2dee4dc"
+          "delta_sha256": "ca32366589ea562cc8d9139a0080047a43e0da49eff7c0c393c404458436b104"
         },
         {
           "hedef": "sharedassets9.assets",
           "boyut": 1926032,
-          "sha256": "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca",
-          "orijinal_sha256": "9414590ee1c2f74762610481320ffb6859e4fa37aed0ad1b19c1b010993d2e1b",
-          "kabul": [],
+          "sha256": "1f95ed93a0ae42c4eab383b5978ebd2e20543131a2b21075c12eedbe2e2fd5e7",
+          "orijinal_sha256": "4313726ca3d37dfda755c18e6c2722f5291de3a18540f842e356ac00a5011b62",
+          "kabul": [
+            "0bc595db81a41b8b7e3f30b442ae955a02bfd3dc54e10875478753db62431cca"
+          ],
           "delta_yolu": "delta/07.vcdiff",
-          "delta_sha256": "c3e6c1d64701ae3b68defa64141a0992c6bf7cc6e469227e01076f6113a76ce1"
+          "delta_sha256": "c907a2ac98ffb7a43092330df8838fa73e559d9d561a2b4f58eadc4ac279afa2"
         },
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/cosmica_assets_all.bundle",
           "boyut": 21273530,
-          "sha256": "907162f741d964554adf752aea9d3b1109fa71b7e761e95df9703d2fd7545eb5",
+          "sha256": "d2dd679bd7cdd1a5b2ae121bde6156cc2192b4f371658bb2c3727e6e700b023a",
           "orijinal_sha256": "da30fc2b73215057f2eca10fae590160b0c02b698ca59f47fcf533bd2cc7274e",
           "kabul": [
             "1c4270a0df8175ff5cafea51bf9a8783bb8335482d151f2f6183b79e00ba134a",
-            "668e5710e2c3e95c4c7e78c4ef86c5b243e4eafbe7ec43fc19d539dc5458456c"
+            "668e5710e2c3e95c4c7e78c4ef86c5b243e4eafbe7ec43fc19d539dc5458456c",
+            "907162f741d964554adf752aea9d3b1109fa71b7e761e95df9703d2fd7545eb5"
           ],
           "delta_yolu": "delta/08.vcdiff",
-          "delta_sha256": "e5fcbce0c1d281bf3239013bbd32cf407bba3b01edd9ac22cf462ffdf0e73f55",
+          "delta_sha256": "ea5dffc377121a0f1618b86877d534e270334d2424f785a549856eb8d35b71be",
           "kaynak_bloklar": [
             [
               64,
@@ -9248,14 +9981,16 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/cosmicubelny24_assets_all.bundle",
           "boyut": 21620297,
-          "sha256": "f572f75460e6bd634d1a418a52c5ae4b0a0456cef41ee377f0f7c0f650cc59e1",
-          "orijinal_sha256": "a1cd56a3a939421c55f92eab499e46b6f88f669142487c2cae1016646f6dcf4b",
+          "sha256": "0df2a48a7ffb0d290aa13169a085f650fd9899b89226416e09baf57d6273e08f",
+          "orijinal_sha256": "8a9e9d951bf54fc8be141c0155ef4abeedbb223169e8453f54b3e0a373127a42",
           "kabul": [
+            "1f0ae7e9cdac3aaace44752a787a8cde31f2e2134288cc7b362112e305644a1c",
             "d3a0e6bd951dcecd5304e44a629df1420e2a452518cf3f032e6a3212cd06147e",
-            "e989d3da0fd085b915ff6f817cf6ab4a4848580f063f5a5112dc0e8f2ae22aa0"
+            "e989d3da0fd085b915ff6f817cf6ab4a4848580f063f5a5112dc0e8f2ae22aa0",
+            "f572f75460e6bd634d1a418a52c5ae4b0a0456cef41ee377f0f7c0f650cc59e1"
           ],
           "delta_yolu": "delta/09.vcdiff",
-          "delta_sha256": "6d40ad830c65787b39daa91f25ad459b8d75e7eb759eb4c0abd3d7d5c1d29580",
+          "delta_sha256": "ab33b674bda53da09fae8f9313c8cf0f0db17a2313309e050ad93805a126983e",
           "kaynak_bloklar": [
             [
               64,
@@ -9283,60 +10018,60 @@
             ],
             [
               134308,
-              104634,
+              104635,
               131072,
               3
             ],
             [
-              4434345,
+              4434346,
               50661,
               131072,
               3
             ],
             [
-              4841961,
+              4841962,
               40134,
               131072,
               3
             ],
             [
-              5535755,
+              5535756,
               57061,
               131072,
               3
             ],
             [
-              5592816,
+              5592817,
               78065,
               131072,
               3
             ],
             [
-              9844250,
+              9844251,
               51000,
               131072,
               3
             ],
             [
-              9895250,
+              9895251,
               38918,
               131072,
               3
             ],
             [
-              10075364,
+              10075365,
               21683,
               131072,
               3
             ],
             [
-              18035550,
+              18035551,
               48627,
               131072,
               3
             ],
             [
-              18084177,
+              18084178,
               38133,
               131072,
               3
@@ -9346,14 +10081,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/critrolecubeb_assets_all.bundle",
           "boyut": 20185046,
-          "sha256": "a31873ae90b81ab37915e30175ff750b2d453103aab7283479ca66381b6892d1",
+          "sha256": "12c6329a660d5dee6d265d54395d8d9ca1d73b67fc9492c28027f0bbddba23f7",
           "orijinal_sha256": "2cec47938c849494a62df2bd383289d551e1b5995aa3721b485cb004fa9e2d62",
           "kabul": [
             "08469dfaabd3904e250461b4fa5ce29c0dfa823ca70e72db69d84a42cfdb1861",
+            "a31873ae90b81ab37915e30175ff750b2d453103aab7283479ca66381b6892d1",
             "b560f49192a7e6c6f7f6fe9781912b999f26f1da22d5f66e837579756e5d4d39"
           ],
           "delta_yolu": "delta/10.vcdiff",
-          "delta_sha256": "2bf877cd0073f11fcbbbe6570a1bc449f2749dd90ffd42f928ef99e9b7b4a1b5",
+          "delta_sha256": "81e5fe73aec43e56d10bbf4da19e49324dd332057b623a2b754ed70b1e60bd55",
           "kaynak_bloklar": [
             [
               64,
@@ -9438,14 +10174,16 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/hanami_assets_all.bundle",
           "boyut": 22975722,
-          "sha256": "7df3a1adfd22ec3fc67e718f176abf068f66e8e7ded39f73939560bfae5e514e",
-          "orijinal_sha256": "4afdfa4de4101b00059a09ea7e4a84d9e0f88d23a4fadb55e372e2eaff7636ed",
+          "sha256": "73ed041cb4a40ee9748c5e56f3ad14865c111b7708d064eada0014e56779f330",
+          "orijinal_sha256": "eda82652cf156eccf8a04dedf82f51d0cf778e48eef8c82dae4ad87baf8d37fd",
           "kabul": [
             "6e7c78edac62a249623bc8679363f332a3a5469cbba48d8ed5d112e1aa14a801",
+            "75a42dec7bd8fcdee55bc0614084fe1e5281ec183b5fdd28806dab7e648823a0",
+            "7df3a1adfd22ec3fc67e718f176abf068f66e8e7ded39f73939560bfae5e514e",
             "cb24c3135f22b9a37f37383bba757244fd12f541555c970b0dfbfaf3d1dabee2"
           ],
           "delta_yolu": "delta/11.vcdiff",
-          "delta_sha256": "5259ad75bc5bfbea14536d6ba5773ea5eff95da0d6268417a0f9bbc040ef6cd9",
+          "delta_sha256": "712d15fa66266a6d212f07ee29d3681c4240ccc764877ef890a2327ffe68130c",
           "kaynak_bloklar": [
             [
               64,
@@ -9542,18 +10280,20 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/initialcosmetics_assets_all.bundle",
           "boyut": 212113386,
-          "sha256": "51147b38f24f4d832778c78de680685b4570119297bea5518150830d198364ea",
-          "orijinal_sha256": "57325f1514d0d434276d7c8456c18a5e14edcb8aaf0d26c79962855d36cd545a",
+          "sha256": "e73410ff086e0376d33edc39b6a1df5e12a958cd487dc391b40235b42cb52586",
+          "orijinal_sha256": "67400dae492383e4407296bd5dc2e75c79d8aec9204d1d8c1e4dfdd80de5d0f9",
           "kabul": [
+            "51147b38f24f4d832778c78de680685b4570119297bea5518150830d198364ea",
             "7b0ae471a9cfb4d29977681fefd3146517568666b64068e1b6333a13f88924c2",
-            "b2c784db0f8bc02952f7642dc8b747399ae72150190e628fbb2801b873688eda"
+            "b2c784db0f8bc02952f7642dc8b747399ae72150190e628fbb2801b873688eda",
+            "df779225a1d493415f83f7c9914b7d2765f70412088b6d0d8f8645eed13eb527"
           ],
           "delta_yolu": "delta/12.vcdiff",
-          "delta_sha256": "f5c96d1dd8f83c11566091d0492d7ea2531faa105e4a6554bf8677fc26f04f3a",
+          "delta_sha256": "026cadcfa03b5c09da1afea567ab855204185f8ce9ecc01f8d39bb699e030bc5",
           "kaynak_bloklar": [
             [
               64,
-              22863,
+              22862,
               62009,
               3
             ],
@@ -9853,102 +10593,102 @@
             ],
             [
               39434614,
-              58549,
+              58551,
               131072,
               3
             ],
             [
-              40307967,
+              40307969,
               54786,
               131072,
               3
             ],
             [
-              42361280,
+              42361282,
               59805,
               131072,
               3
             ],
             [
-              43045201,
+              43045203,
               54498,
               131072,
               3
             ],
             [
-              43437127,
-              59963,
+              43437129,
+              59965,
               131072,
               3
             ],
             [
-              44014213,
+              44014217,
               56130,
               131072,
               3
             ],
             [
-              46291024,
+              46291028,
               56600,
               131072,
               3
             ],
             [
-              46402723,
+              46402727,
               57296,
               131072,
               3
             ],
             [
-              47089385,
+              47089389,
               58981,
               131072,
               3
             ],
             [
-              56448882,
+              56448886,
               59264,
               131072,
               3
             ],
             [
-              57853434,
+              57853438,
               61038,
               131072,
               3
             ],
             [
-              58549400,
+              58549404,
               57667,
               131072,
               3
             ],
             [
-              58838923,
+              58838927,
               57126,
               131072,
               3
             ],
             [
-              58896049,
+              58896053,
               54646,
               131072,
               3
             ],
             [
-              59691174,
+              59691178,
               59550,
               131072,
               3
             ],
             [
-              61059098,
+              61059102,
               56682,
               131072,
               3
             ],
             [
-              61227438,
+              61227442,
               53662,
               131072,
               3
@@ -9958,14 +10698,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/kamurocho_assets_all.bundle",
           "boyut": 34394634,
-          "sha256": "16bab9b92bf1fb525641b1f07461538912f6f556565e2e8e02108bf0d81ed02a",
+          "sha256": "eaefb01d9c281eb548d312a7319c3310957648f3184b36accad809314e81722b",
           "orijinal_sha256": "bc191c5c03ca2581558dd880482709de939eedac2d491a5b68310307854a1236",
           "kabul": [
+            "16bab9b92bf1fb525641b1f07461538912f6f556565e2e8e02108bf0d81ed02a",
             "3cd655de39176c60ba6f1fa579ab1b5599a5ae4e6e3aa1c9e085f974d1306fb5",
             "d7b5beba38dbbb171bf766b1ad4a9468792070a98f14eb8b31a5a1220863cd47"
           ],
           "delta_yolu": "delta/13.vcdiff",
-          "delta_sha256": "3bfb268c156455c0b1be1dbdd5e65a0b48d22b509de497ec3d92d89e83008758",
+          "delta_sha256": "8b7f49aa2993dac2f0360f3e2cf74b4ea27894b438d8065ea3adf9eb44919ae5",
           "kaynak_bloklar": [
             [
               64,
@@ -10104,14 +10845,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/pawsnclaws_assets_all.bundle",
           "boyut": 30396889,
-          "sha256": "fe66eacfa9a4d4882b6aeb461ae48d3cc122231ec6ed9f83114bbc6a5e3a59f7",
+          "sha256": "e5d00e6fc00e3a570a5c7c49a58596fe145d666fa53faa1ce97b1fa79ff9b730",
           "orijinal_sha256": "07f6342edd9f3b08020e5c647382ea3956225dafe409f7cfcb939036dbe4c552",
           "kabul": [
             "37983795e97876d58ba6ae259b7c76ad53eeafbd042eec8a074a67fcc36fe0be",
-            "4d244bf1a97b4ae9517d2b569d50a6d593065f64c6acaf2a0707ad31a317dd77"
+            "4d244bf1a97b4ae9517d2b569d50a6d593065f64c6acaf2a0707ad31a317dd77",
+            "fe66eacfa9a4d4882b6aeb461ae48d3cc122231ec6ed9f83114bbc6a5e3a59f7"
           ],
           "delta_yolu": "delta/14.vcdiff",
-          "delta_sha256": "6ab252c4974467f1d067de7671acebb684d709d24c06e52474fd346d6582b71a",
+          "delta_sha256": "2f5e77ad694ab3edef36dbb0dc938b8dc4713deba1a712260a09d39c9e9eca63",
           "kaynak_bloklar": [
             [
               64,
@@ -10268,14 +11010,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/projectparasitecubeb_assets_all.bundle",
           "boyut": 19484971,
-          "sha256": "bc865897dc923305532c2436cdf0c6b062970721fcf0220524b59065711e73a0",
+          "sha256": "31e1d547b8055a7753fb48a8ce07e3cc9c38895f1e5448830247c0934353fa38",
           "orijinal_sha256": "fa08edc711c2acfa78789aff759ae900fd13f42bc437edbbf138e3b8a32ac83b",
           "kabul": [
             "4321c845fae65fc4327fd78c47869d27b45fc54856f9ee5e5690466964cdc6eb",
-            "91152b0a9dd7f71b8a991970669b403e779b217dfb784a660c8a7351ae26768e"
+            "91152b0a9dd7f71b8a991970669b403e779b217dfb784a660c8a7351ae26768e",
+            "bc865897dc923305532c2436cdf0c6b062970721fcf0220524b59065711e73a0"
           ],
           "delta_yolu": "delta/15.vcdiff",
-          "delta_sha256": "650c239e11d7e28343bffde056a57c92fbf6fad3fbabeea2ee754b55665655c9",
+          "delta_sha256": "59be7f6f42bde8d61d1fb55496bd6f83a7fe12259f1fa7d9890ffce2f1d8a757",
           "kaynak_bloklar": [
             [
               64,
@@ -10360,14 +11103,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/racingcubeb_assets_all.bundle",
           "boyut": 19077958,
-          "sha256": "9e757b62e0c2d7b37fa42b41dfa421df453705faf2b950a87e4619a43e0d1c3a",
+          "sha256": "e3e2dd0af7a49d74e683ab4c8e6be053a4da06d042aabd40ffbd56c6654fc936",
           "orijinal_sha256": "4c2d386b2fd5e8ea3e117525b5b525bad6c2683261a959df41b379f485e4240c",
           "kabul": [
             "0b92ed539d8e531e84e913df11993f5698650ebe9f03de3d75d1244844b43c4b",
+            "9e757b62e0c2d7b37fa42b41dfa421df453705faf2b950a87e4619a43e0d1c3a",
             "cbd413a060b01b8cbc9e105e08f5c217f27c61bd46debde02d697e0c751a3e37"
           ],
           "delta_yolu": "delta/16.vcdiff",
-          "delta_sha256": "77b5353388248b8701b90f927df2dfefb19d65fc893e02defc62c10f9a4f8aee",
+          "delta_sha256": "dc569bd778177d1c55618fc9e4ceaea599f3f8de91eb9ab2f8dfb1fddbae5d40",
           "kaynak_bloklar": [
             [
               64,
@@ -10434,14 +11178,15 @@
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/stardewb_assets_all.bundle",
           "boyut": 19940808,
-          "sha256": "358c6013712b5602df416ccbb37450fb2a4f5be8fc1a81c517ac39b971d4bd73",
+          "sha256": "b442f671d97426e21a242bc2c10ecd23e563cb836d774f11311dda6dfdc3b321",
           "orijinal_sha256": "1f4b7ac57be9d39bd72ee6e259cdb00570440a376ec122873afd793435706a48",
           "kabul": [
+            "358c6013712b5602df416ccbb37450fb2a4f5be8fc1a81c517ac39b971d4bd73",
             "831ac1a66838b1ae9ca8335ba557b479601149117c3b34493537957a066df4eb",
             "da66625932c36c9f89d9634f55a42387b46db25afcf76c8d1cad12f29c79d606"
           ],
           "delta_yolu": "delta/17.vcdiff",
-          "delta_sha256": "f1b684ca04f9148f537df04ea6d6fc4a152934335417137fdb714ece63036bde",
+          "delta_sha256": "bc747f8a6c0d1b7751c5c7b24268d5d964c26cda0631cd99de27af29f895803b",
           "kaynak_bloklar": [
             [
               64,
@@ -10532,11 +11277,13 @@
         {
           "hedef": "level6",
           "boyut": 59968,
-          "sha256": "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c",
-          "orijinal_sha256": "0acfbe41046220038a7fe85c51ad4cd1a33c914011d881637d87bda2f6fb1dc1",
-          "kabul": [],
+          "sha256": "3c4f7c5e5d6d4b1060ed755c9d53551e6d2954729f8520d91018fad969d628a7",
+          "orijinal_sha256": "20ccdabcc78c028b3a10f402b6d8592da4a1ac18e83ce0917d1e7ab4fbea1177",
+          "kabul": [
+            "c5ddb84cc05e54297c5fcef237f6b05528fcdb2d1a5dbebbde4112f16a12e01c"
+          ],
           "delta_yolu": "delta/18.vcdiff",
-          "delta_sha256": "6848c02b6781352062c9062ed35c9f87ea2d60da62474d3c9cd8cc094fbf41a4"
+          "delta_sha256": "55cbd81a158dbd057be484443e767bc1c28f30b96ead791e1bede4d770ac6ef7"
         }
       ],
       "ekler": {
@@ -11716,8 +12463,8 @@
           {
             "hedef": "BepInEx/plugins/AutCeviriDuzeltme.dll",
             "paket_yolu": "ek/01_AutCeviriDuzeltme.dll",
-            "sha256": "4af857ca68dce9b0c4961debdc36b70558a81b0129ea5b74186b577da016b326",
-            "boyut": 24064
+            "sha256": "afd845213c7513b6c1568f56af1830e4b857c4b380c090eaedddf4ef37d6026f",
+            "boyut": 41984
           }
         ],
         "konsol": {

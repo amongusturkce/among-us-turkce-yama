@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.10/AU-Turkce-Ceviri-1.0.10-Setup.exe",
-  "sha256": "b5ccdf6e19e5f77b6169f6bd9c5a5e481413776643f90ece3444b193e5b29951",
-  "release_notes": "Güncelle artık tek tuş: uygulama ve yama birlikte, kurulum ekranı açılmadan güncellenir. Güncelleme olduğunda pencere açılmaz; sağ üstte Güncelle görünür ve ilerleme butonun üstünde izlenir. Uygulama güncellenince kendiliğinden yeniden açılır.",
-  "published_at": "2026-11-23"
+  "version": "1.0.11",
+  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.11/AU-Turkce-Ceviri-1.0.11-Setup.exe",
+  "sha256": "8ef6deb047daee5ae6643d9046f4c740647724fe457143bfcbff1a6f19da2a65",
+  "release_notes": "Oyun güncellendiğinde uygulama artık hata vermiyor: yama yeni sürümü henüz desteklemiyorsa ana düğmede \"Yama güncel değil\" yazar, basınca ne olduğunu anlatır. Düğmeler \"Oyunu Başlat\" ve \"Yamayı Kaldır\" oldu, oyun sürümü artık sürüm numarasıyla (19.1.0) görünür. İçinde v2.6 yaması gelir.",
+  "published_at": "2026-12-07"
 }
