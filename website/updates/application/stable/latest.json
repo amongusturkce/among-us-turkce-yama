@@ -1,7 +1,7 @@
 {
-  "version": "1.0.11",
-  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.11/AU-Turkce-Ceviri-1.0.11-Setup.exe",
-  "sha256": "8ef6deb047daee5ae6643d9046f4c740647724fe457143bfcbff1a6f19da2a65",
-  "release_notes": "Oyun güncellendiğinde uygulama artık hata vermiyor: yama yeni sürümü henüz desteklemiyorsa ana düğmede \"Yama güncel değil\" yazar, basınca ne olduğunu anlatır. Düğmeler \"Oyunu Başlat\" ve \"Yamayı Kaldır\" oldu, oyun sürümü artık sürüm numarasıyla (19.1.0) görünür. İçinde v2.6 yaması gelir.",
-  "published_at": "2026-12-07"
+  "version": "1.0.12",
+  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.12/AU-Turkce-Ceviri-1.0.12-Setup.exe",
+  "sha256": "0dcbf4f9310ee88087799f257715ee988890fa4f31729fbeeba89f4ef8619e51",
+  "release_notes": "Oto Güncelleyici: yama artık yeni sürüm çıktığında oyunu kapatınca arka planda kendiliğinden güncelleniyor, oyun açıkken hiçbir şeye dokunmuyor. Epic Games, Steam ve Xbox kurulumları farklı disklerde de bulunuyor. İçinde v2.6 yamasının son hâli gelir: rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi.",
+  "published_at": "2026-12-11"
 }
