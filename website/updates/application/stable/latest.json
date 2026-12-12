@@ -1,7 +1,7 @@
 {
-  "version": "1.0.12",
-  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.12/AU-Turkce-Ceviri-1.0.12-Setup.exe",
-  "sha256": "0dcbf4f9310ee88087799f257715ee988890fa4f31729fbeeba89f4ef8619e51",
-  "release_notes": "Oto Güncelleyici: yama artık yeni sürüm çıktığında oyunu kapatınca arka planda kendiliğinden güncelleniyor, oyun açıkken hiçbir şeye dokunmuyor. Epic Games, Steam ve Xbox kurulumları farklı disklerde de bulunuyor. İçinde v2.6 yamasının son hâli gelir: rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi.",
-  "published_at": "2026-12-11"
+  "version": "1.0.13",
+  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.13/AU-Turkce-Ceviri-1.0.13-Setup.exe",
+  "sha256": "fabcef699f9347e9a09ee64ae668d7dbe938e780fda7d70000357d4aad58f31d",
+  "release_notes": "Modlu Among Us uyumluluğu (mevcut BepInEx ve diğer modlara dokunmadan kurulum/kaldırma), Yamayı Kur onay penceresi, akıcı ilerleme çubuğu, temiz hata mesajları ve kozmik küp adları düzeltilmiş v2.6 (2.8.1) yaması.",
+  "published_at": "2026-12-12"
 }

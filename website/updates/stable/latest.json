@@ -7,8 +7,8 @@
   "kanal": "stable",
   "kilitli": false,
   "yama": {
-    "surum": "2.8.0",
-    "tarih": "2026-12-11",
+    "surum": "2.8.1",
+    "tarih": "2026-12-12",
     "notlar": "Among Us Türkçe Yama v2.6 (Oto Güncelleyici): yama artık oyun kapanınca kendiliğinden güncelleniyor. Rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi, \"Nasıl Oynanır?\" düğmesi Türkçe. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
     "minimum_atr": "5.4.0"
   },
@@ -30,11 +30,11 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-2.8.0-steam.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.0/atr-yama-2.8.0-steam.zip",
-      "boyut": 2086326,
-      "sha256": "7c255069d6bf70d556002b8921ffaf5acd40d763ea4806962110cf84c4cfad74",
-      "tarih": "2026-12-11",
+      "dosya": "atr-yama-2.8.1-steam.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.1/atr-yama-2.8.1-steam.zip",
+      "boyut": 2086356,
+      "sha256": "2d95c1d78919aa1cffad6345a5e5564e9f882036f7c0c1fb8f26ce120234737f",
+      "tarih": "2026-12-12",
       "notlar": "Among Us Türkçe Yama v2.6 (Oto Güncelleyici): yama artık oyun kapanınca kendiliğinden güncelleniyor. Rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi, \"Nasıl Oynanır?\" düğmesi Türkçe. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
@@ -1433,15 +1433,16 @@
         },
         {
           "hedef": "StreamingAssets/aa/Steam/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
-          "boyut": 3001797,
-          "sha256": "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601",
+          "boyut": 3554842,
+          "sha256": "9da9b4c4877acb560d5829fb7aa5f9ebdcf5f88469a417669af45f8896af818e",
           "orijinal_sha256": "0b5504393b6af244f2b9434c49a9f7f8d2cd5712737153aac3851ec531471cb6",
           "kabul": [
             "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
-            "830b9648e17d12a488e2b7a98e8b071ed72c13ad4e521c79ab16b8773a6ea462"
+            "316e6072c6e34024935b87fec27e60156395a19b796abab9a0ec673515e24092",
+            "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601"
           ],
           "delta_yolu": "delta/10.vcdiff",
-          "delta_sha256": "a75d36bc5179603578db4919142de0c017b71e3bf0fe22af1dd5a02241d17a44",
+          "delta_sha256": "d87037091aaaa3223e66aa303ed9d6475ca633a814e7a87fa98b9916a451dbc6",
           "kaynak_bloklar": [
             [
               64,
@@ -1456,6 +1457,12 @@
               3
             ],
             [
+              53284,
+              52723,
+              131072,
+              3
+            ],
+            [
               106007,
               54490,
               131072,
@@ -1464,6 +1471,18 @@
             [
               160497,
               54620,
+              131072,
+              3
+            ],
+            [
+              215117,
+              53721,
+              131072,
+              3
+            ],
+            [
+              361614,
+              48077,
               131072,
               3
             ],
@@ -1498,8 +1517,32 @@
               3
             ],
             [
+              1045568,
+              56247,
+              131072,
+              3
+            ],
+            [
+              1153858,
+              53399,
+              131072,
+              3
+            ],
+            [
+              1207257,
+              51865,
+              131072,
+              3
+            ],
+            [
               1259122,
               58859,
+              131072,
+              3
+            ],
+            [
+              1317981,
+              48891,
               131072,
               3
             ]
@@ -4162,11 +4205,11 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-2.8.0-epic.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.0/atr-yama-2.8.0-epic.zip",
-      "boyut": 2086063,
-      "sha256": "944b65ba792e301867e920ccd129bbf227215258a1693f2a2a50aa66fd82214d",
-      "tarih": "2026-12-11",
+      "dosya": "atr-yama-2.8.1-epic.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.1/atr-yama-2.8.1-epic.zip",
+      "boyut": 2086093,
+      "sha256": "a126add4b177a21f3ff43fe1e0cc14e56ffdb5840aca4d0d54f8dd61a7f278a4",
+      "tarih": "2026-12-12",
       "notlar": "Among Us Türkçe Yama v2.6 (Oto Güncelleyici): yama artık oyun kapanınca kendiliğinden güncelleniyor. Rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi, \"Nasıl Oynanır?\" düğmesi Türkçe. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
@@ -6927,15 +6970,16 @@
         },
         {
           "hedef": "StreamingAssets/aa/EGS/StandaloneWindows/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
-          "boyut": 3001797,
-          "sha256": "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601",
+          "boyut": 3554842,
+          "sha256": "9da9b4c4877acb560d5829fb7aa5f9ebdcf5f88469a417669af45f8896af818e",
           "orijinal_sha256": "0b5504393b6af244f2b9434c49a9f7f8d2cd5712737153aac3851ec531471cb6",
           "kabul": [
             "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
-            "830b9648e17d12a488e2b7a98e8b071ed72c13ad4e521c79ab16b8773a6ea462"
+            "316e6072c6e34024935b87fec27e60156395a19b796abab9a0ec673515e24092",
+            "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601"
           ],
           "delta_yolu": "delta/11.vcdiff",
-          "delta_sha256": "a75d36bc5179603578db4919142de0c017b71e3bf0fe22af1dd5a02241d17a44",
+          "delta_sha256": "d87037091aaaa3223e66aa303ed9d6475ca633a814e7a87fa98b9916a451dbc6",
           "kaynak_bloklar": [
             [
               64,
@@ -6950,6 +6994,12 @@
               3
             ],
             [
+              53284,
+              52723,
+              131072,
+              3
+            ],
+            [
               106007,
               54490,
               131072,
@@ -6958,6 +7008,18 @@
             [
               160497,
               54620,
+              131072,
+              3
+            ],
+            [
+              215117,
+              53721,
+              131072,
+              3
+            ],
+            [
+              361614,
+              48077,
               131072,
               3
             ],
@@ -6992,8 +7054,32 @@
               3
             ],
             [
+              1045568,
+              56247,
+              131072,
+              3
+            ],
+            [
+              1153858,
+              53399,
+              131072,
+              3
+            ],
+            [
+              1207257,
+              51865,
+              131072,
+              3
+            ],
+            [
               1259122,
               58859,
+              131072,
+              3
+            ],
+            [
+              1317981,
+              48891,
               131072,
               3
             ]
@@ -8296,11 +8382,11 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-2.8.0-msix.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.0/atr-yama-2.8.0-msix.zip",
-      "boyut": 2087248,
-      "sha256": "547ec757e5a131d0ec600c9621992be98358941d39f18a078ca5c94daa2466f6",
-      "tarih": "2026-12-11",
+      "dosya": "atr-yama-2.8.1-msix.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/2.8.1/atr-yama-2.8.1-msix.zip",
+      "boyut": 2087228,
+      "sha256": "6b68b55156e70e12b0d0a1c1fe205ec6cef356c700efe93fd27895bcb088133f",
+      "tarih": "2026-12-12",
       "notlar": "Among Us Türkçe Yama v2.6 (Oto Güncelleyici): yama artık oyun kapanınca kendiliğinden güncelleniyor. Rol ekranındaki Ç ve Ş harfleri ile \"?\" işareti düzeltildi, \"Nasıl Oynanır?\" düğmesi Türkçe. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [
         {
@@ -9666,15 +9752,16 @@
         },
         {
           "hedef": "StreamingAssets/aa/Win10/StandaloneWindows64/referencedatagroup_assets_all_f9d695c3a2fd65107168a77b00aee37a.bundle",
-          "boyut": 3001797,
-          "sha256": "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601",
+          "boyut": 3554842,
+          "sha256": "9da9b4c4877acb560d5829fb7aa5f9ebdcf5f88469a417669af45f8896af818e",
           "orijinal_sha256": "5aa735de8d7590429299ac8c6b8d30558a41f362fa5f59f7d53046dbf96a51b8",
           "kabul": [
             "165881860df85d9b498e43b5325f46154a2eba2c6c580969553387c0e49d4231",
-            "830b9648e17d12a488e2b7a98e8b071ed72c13ad4e521c79ab16b8773a6ea462"
+            "316e6072c6e34024935b87fec27e60156395a19b796abab9a0ec673515e24092",
+            "ff74b2ec537756f6283b5d8bb4f6da1a5848dac8b729f3bbac6309c4d20ed601"
           ],
           "delta_yolu": "delta/01.vcdiff",
-          "delta_sha256": "12f6bc89d2e360fef7ac3e6b4bc3ee267914a27f033b1ee82923fc1246b937be",
+          "delta_sha256": "420be303deccf373b5519b5b224444cd6118350f1d70f618db4f2ad45ed4f547",
           "kaynak_bloklar": [
             [
               64,
@@ -9689,6 +9776,12 @@
               3
             ],
             [
+              53267,
+              52723,
+              131072,
+              3
+            ],
+            [
               105990,
               54490,
               131072,
@@ -9697,6 +9790,18 @@
             [
               160480,
               54620,
+              131072,
+              3
+            ],
+            [
+              215100,
+              53721,
+              131072,
+              3
+            ],
+            [
+              361597,
+              48077,
               131072,
               3
             ],
@@ -9731,8 +9836,32 @@
               3
             ],
             [
+              1045551,
+              56247,
+              131072,
+              3
+            ],
+            [
+              1153841,
+              53399,
+              131072,
+              3
+            ],
+            [
+              1207240,
+              51865,
+              131072,
+              3
+            ],
+            [
               1259105,
               58859,
+              131072,
+              3
+            ],
+            [
+              1317964,
+              48891,
               131072,
               3
             ]
