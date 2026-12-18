@@ -1,7 +1,7 @@
 {
-  "version": "1.0.13",
-  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.13/AU-Turkce-Ceviri-1.0.13-Setup.exe",
-  "sha256": "fabcef699f9347e9a09ee64ae668d7dbe938e780fda7d70000357d4aad58f31d",
-  "release_notes": "Modlu Among Us uyumluluğu (mevcut BepInEx ve diğer modlara dokunmadan kurulum/kaldırma), Yamayı Kur onay penceresi, akıcı ilerleme çubuğu, temiz hata mesajları ve kozmik küp adları düzeltilmiş v2.6 (2.8.1) yaması.",
-  "published_at": "2026-12-12"
+  "version": "1.0.14",
+  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.14/AU-Turkce-Ceviri-1.0.14-Setup.exe",
+  "sha256": "63a46d80863e1a079e2703b29bef25edb3843347459efc807111333b88bcca60",
+  "release_notes": "v2.7 (3.0.0): Türkçe yama artık oyun dosyalarını değiştirmeden çeviri eklentisi (DLL) olarak çalışır. Eski dosya yaması otomatik geri alınır. İstanbul sunucusu, yeni ayarlar sekmesi ve tuş atama çevirisi.",
+  "published_at": "2026-12-18"
 }
