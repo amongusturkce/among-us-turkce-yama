@@ -8,7 +8,7 @@
   "kilitli": false,
   "yama": {
     "surum": "3.0.0",
-    "tarih": "2026-12-18",
+    "tarih": "2026-12-19",
     "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
     "minimum_atr": "5.5.0"
   },
@@ -34,7 +34,7 @@
       "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.0/atr-yama-3.0.0-steam.zip",
       "boyut": 5507232,
       "sha256": "c2be3f6b1e2df0333bacf39fbbf8c09a9ca55c071856ee3283dfbd16e9146cd8",
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
@@ -1423,7 +1423,7 @@
       "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.0/atr-yama-3.0.0-epic.zip",
       "boyut": 5507232,
       "sha256": "c2be3f6b1e2df0333bacf39fbbf8c09a9ca55c071856ee3283dfbd16e9146cd8",
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
@@ -2814,7 +2814,7 @@
       "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.0/atr-yama-3.0.0-msix.zip",
       "boyut": 5507232,
       "sha256": "64974cb1aa871768fcaca1111c447f1f996028bf8953d24e6f1ae3d177b2e0e0",
-      "tarih": "2026-12-18",
+      "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
