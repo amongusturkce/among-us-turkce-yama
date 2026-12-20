@@ -7,7 +7,7 @@
   "kanal": "stable",
   "kilitli": false,
   "yama": {
-    "surum": "3.0.5",
+    "surum": "3.0.6",
     "tarih": "2026-12-20",
     "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
     "minimum_atr": "5.5.0"
@@ -30,10 +30,10 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.5-steam.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.5/atr-yama-3.0.5-steam.zip",
-      "boyut": 5600416,
-      "sha256": "dbbfdd7325d7ae9f985df7564320233cd2669c656584d9099d9a7d2e537247c1",
+      "dosya": "atr-yama-3.0.6-steam.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.6/atr-yama-3.0.6-steam.zip",
+      "boyut": 5623968,
+      "sha256": "4b157bae78eae66fc4628bac452be47fdd672070acdc29849035e20adfde447a",
       "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
@@ -1208,8 +1208,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5600256,
-            "sha256": "bf460dec32b6e0f3f970ee4369057ae5de7baddd868f965d2a03366d51f2ca3f"
+            "boyut": 5623808,
+            "sha256": "cccac83dc06ce8ef2b13ea262130da5270b1fe5f2243a748643e28ac6fa808b1"
           }
         ],
         "konsol": {
@@ -1419,10 +1419,10 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.5-epic.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.5/atr-yama-3.0.5-epic.zip",
-      "boyut": 5600416,
-      "sha256": "dbbfdd7325d7ae9f985df7564320233cd2669c656584d9099d9a7d2e537247c1",
+      "dosya": "atr-yama-3.0.6-epic.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.6/atr-yama-3.0.6-epic.zip",
+      "boyut": 5623968,
+      "sha256": "4b157bae78eae66fc4628bac452be47fdd672070acdc29849035e20adfde447a",
       "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
@@ -2597,8 +2597,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5600256,
-            "sha256": "bf460dec32b6e0f3f970ee4369057ae5de7baddd868f965d2a03366d51f2ca3f"
+            "boyut": 5623808,
+            "sha256": "cccac83dc06ce8ef2b13ea262130da5270b1fe5f2243a748643e28ac6fa808b1"
           }
         ],
         "konsol": {
@@ -2810,10 +2810,10 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.5-msix.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.5/atr-yama-3.0.5-msix.zip",
-      "boyut": 5600416,
-      "sha256": "dbbfdd7325d7ae9f985df7564320233cd2669c656584d9099d9a7d2e537247c1",
+      "dosya": "atr-yama-3.0.6-msix.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.6/atr-yama-3.0.6-msix.zip",
+      "boyut": 5623968,
+      "sha256": "4b157bae78eae66fc4628bac452be47fdd672070acdc29849035e20adfde447a",
       "tarih": "2026-12-19",
       "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
@@ -3988,8 +3988,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5600256,
-            "sha256": "bf460dec32b6e0f3f970ee4369057ae5de7baddd868f965d2a03366d51f2ca3f"
+            "boyut": 5623808,
+            "sha256": "cccac83dc06ce8ef2b13ea262130da5270b1fe5f2243a748643e28ac6fa808b1"
           }
         ],
         "konsol": {
