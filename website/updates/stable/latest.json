@@ -2,14 +2,14 @@
   "semasi": 1,
   "urun": {
     "ad": "Among Us Türkçe Yama",
-    "surum_etiketi": "v2.7"
+    "surum_etiketi": "v2.7.1"
   },
   "kanal": "stable",
   "kilitli": false,
   "yama": {
-    "surum": "3.0.7",
-    "tarih": "2026-12-22",
-    "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+    "surum": "3.0.8",
+    "tarih": "2026-12-23",
+    "notlar": "Among Us Türkçe Yama v2.7.1: 'Evcil Hayvan' artık 'Yoldaş'; İ harfi ve Kozmik Küp adları düzeltildi. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
     "minimum_atr": "5.5.0"
   },
   "oyun": {
@@ -30,12 +30,12 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.7-steam.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.7/atr-yama-3.0.7-steam.zip",
-      "boyut": 5624992,
-      "sha256": "8d9f356995606a79542c4fccd49fa6dc31f9fa98aea78a5cbeadcd2c5b8426e6",
+      "dosya": "atr-yama-3.0.8-steam.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.8/atr-yama-3.0.8-steam.zip",
+      "boyut": 5637280,
+      "sha256": "0b9b87ee12877a78b6ff74c041d4c5a99cc405cba718710475c42662495fc3e8",
       "tarih": "2026-12-19",
-      "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "notlar": "Among Us Türkçe Yama v2.7.1: 'Evcil Hayvan' artık 'Yoldaş'; İ harfi ve Kozmik Küp adları düzeltildi. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
         "bepinex": {
@@ -1208,8 +1208,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5624832,
-            "sha256": "5ab541c7e3b1df182f9ec1b47f9688f9ad002f02d7c277678e97fec1a1d6d637"
+            "boyut": 5637120,
+            "sha256": "19c49a7b021b27dea96e7963494c0161f618a3131f079cd39c0ed1c374ddc094"
           }
         ],
         "konsol": {
@@ -1419,12 +1419,12 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.7-epic.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.7/atr-yama-3.0.7-epic.zip",
-      "boyut": 5624992,
-      "sha256": "8d9f356995606a79542c4fccd49fa6dc31f9fa98aea78a5cbeadcd2c5b8426e6",
+      "dosya": "atr-yama-3.0.8-epic.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.8/atr-yama-3.0.8-epic.zip",
+      "boyut": 5637280,
+      "sha256": "0b9b87ee12877a78b6ff74c041d4c5a99cc405cba718710475c42662495fc3e8",
       "tarih": "2026-12-19",
-      "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "notlar": "Among Us Türkçe Yama v2.7.1: 'Evcil Hayvan' artık 'Yoldaş'; İ harfi ve Kozmik Küp adları düzeltildi. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
         "bepinex": {
@@ -2597,8 +2597,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5624832,
-            "sha256": "5ab541c7e3b1df182f9ec1b47f9688f9ad002f02d7c277678e97fec1a1d6d637"
+            "boyut": 5637120,
+            "sha256": "19c49a7b021b27dea96e7963494c0161f618a3131f079cd39c0ed1c374ddc094"
           }
         ],
         "konsol": {
@@ -2810,12 +2810,12 @@
       "oyun_surumleri": [
         "2026.12.1"
       ],
-      "dosya": "atr-yama-3.0.7-msix.zip",
-      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.7/atr-yama-3.0.7-msix.zip",
-      "boyut": 5624992,
-      "sha256": "8d9f356995606a79542c4fccd49fa6dc31f9fa98aea78a5cbeadcd2c5b8426e6",
+      "dosya": "atr-yama-3.0.8-msix.zip",
+      "url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/3.0.8/atr-yama-3.0.8-msix.zip",
+      "boyut": 5637280,
+      "sha256": "0b9b87ee12877a78b6ff74c041d4c5a99cc405cba718710475c42662495fc3e8",
       "tarih": "2026-12-19",
-      "notlar": "Among Us Türkçe Yama v2.7 (Büyük Güncelleme): yeni yama sistemi — oyun dosyalarına dokunulmaz, yalnızca çeviri eklentisi eklenir; eski yama otomatik geri alınır. Ayarlar'da 'AU: Türkçe' sekmesi, Türkçe tuş atama ekranı ve hata düzeltmeleri. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
+      "notlar": "Among Us Türkçe Yama v2.7.1: 'Evcil Hayvan' artık 'Yoldaş'; İ harfi ve Kozmik Küp adları düzeltildi. Ücretsiz topluluk projesidir; InnerSloth ile bağlantılı değildir.",
       "dosyalar": [],
       "ekler": {
         "bepinex": {
@@ -3988,8 +3988,8 @@
           {
             "hedef": "BepInEx/plugins/AUTurkishTranslations.dll",
             "paket_yolu": "ek/00_AUTurkishTranslations.dll",
-            "boyut": 5624832,
-            "sha256": "5ab541c7e3b1df182f9ec1b47f9688f9ad002f02d7c277678e97fec1a1d6d637"
+            "boyut": 5637120,
+            "sha256": "19c49a7b021b27dea96e7963494c0161f618a3131f079cd39c0ed1c374ddc094"
           }
         ],
         "konsol": {

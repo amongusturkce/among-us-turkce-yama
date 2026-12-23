@@ -1,7 +1,7 @@
 {
-  "version": "1.0.14",
-  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.14/AU-Turkce-Ceviri-1.0.14-Setup.exe",
-  "sha256": "63a46d80863e1a079e2703b29bef25edb3843347459efc807111333b88bcca60",
-  "release_notes": "v2.7 (3.0.0): Türkçe yama artık oyun dosyalarını değiştirmeden çeviri eklentisi (DLL) olarak çalışır. Eski dosya yaması otomatik geri alınır. İstanbul sunucusu, yeni ayarlar sekmesi ve tuş atama çevirisi.",
-  "published_at": "2026-12-18"
+  "version": "1.0.16",
+  "download_url": "https://github.com/amongusturkce/among-us-turkce-yama/releases/download/app-v1.0.16/AU-Turkce-Ceviri-1.0.16-Setup.exe",
+  "sha256": "626c692b36086c82efa18e22f600900d0991ee3e1aba3ea586ec7b241e06427b",
+  "release_notes": "Uygulama baştan tasarlandı: yeni görünüm, daha hızlı ve sağlam altyapı. Yama artık uygulama açıkken de kendiliğinden güncellenir. Oyun klasörünü kendin seçebilirsin.",
+  "published_at": "2026-12-23"
 }
